@@ -239,6 +239,9 @@ html[lang^="zh"] .project-tagline { font-style: normal; }
 .varde .project-tagline { color: var(--varde-moss); }
 .varde .features b { color: var(--ink); }
 .varde .meta span { background: #eef1f3; }
+.varde .meta .live { display: inline-flex; align-items: center; gap: 7px; color: var(--varde-moss); font-weight: 500; }
+.varde .live .pulse { padding: 0; width: 7px; height: 7px; background: var(--varde-moss); box-shadow: 0 0 0 0 rgba(18, 128, 80, 0.5); }
+.project-cta { margin-top: 24px; gap: 8px; }
 .varde-mark { border-radius: 14px; background: #f3f5f6; padding: 6px; }
 .varde-moss { margin: 0; justify-self: center; max-width: 360px; }
 .varde-moss img { width: 100%; height: auto; }
@@ -333,6 +336,10 @@ html[lang^="zh"] .project-tagline { font-style: normal; }
 .case-joy .case-art { background: #1a1a1a; }
 .case-body { padding: 22px 82px 26px 26px; }
 .case-domain { font-size: 13px; color: var(--ink-soft); letter-spacing: 0.02em; }
+.case-ver {
+  font: 500 12px/1 var(--sans); letter-spacing: 0.06em; vertical-align: middle;
+  padding: 4px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-soft);
+}
 .case h4 { font-size: 30px; margin: 6px 0 4px; }
 .case-body p:last-child { font-size: 15px; color: var(--ink-soft); }
 .case-arrow {

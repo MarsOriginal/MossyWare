@@ -120,10 +120,10 @@
         <h3 class="cases-title reveal">{{cases.title}}</h3>
         <div class="case-grid">
           <a class="case case-tea reveal" href="https://tealog.com.au" target="_blank" rel="noopener">
-            <div class="case-art"><img src="{{@root}}assets/cases/tealog.webp" alt="{{cases.teaAlt}}" loading="lazy" width="1280" height="720" /></div>
+            <div class="case-art"><img src="{{@root}}assets/cases/tealog-{{@code}}.webp" alt="{{cases.teaAlt}}" loading="lazy" width="1280" height="720" /></div>
             <div class="case-body">
               <p class="case-domain">tealog.com.au</p>
-              <h4>TEALOG</h4>
+              <h4>TEALOG <span class="case-ver">3.0</span></h4>
               <p>{{cases.tea}}</p>
             </div>
             <span class="case-arrow" aria-hidden="true">↗</span>
@@ -167,7 +167,7 @@
             <li><b>{{orbit.f3t}}</b><span>{{orbit.f3}}</span></li>
             <li><b>{{orbit.f4t}}</b><span>{{orbit.f4}}</span></li>
           </ul>
-          <p class="meta"><span>v0.9.5</span><span>iOS · Android</span><span>English · 简体 · 繁體</span></p>
+          <p class="meta"><span>v1.0</span><span>{{orbit.store}}</span><span>English · 简体 · 繁體</span></p>{{@orbitStore}}
         </div>
         <div class="orbit-stage">
           <svg class="rings" viewBox="0 0 500 500" aria-hidden="true">
@@ -200,7 +200,8 @@
               <li><b>{{varde.f3t}}</b><span>{{varde.f3}}</span></li>
               <li><b>{{varde.f4t}}</b><span>{{varde.f4}}</span></li>
             </ul>
-            <p class="meta"><span>v0.1</span><span>{{varde.host}}</span><span>English · 简体中文</span></p>
+            <p class="meta"><span class="live"><span class="pulse"></span>{{varde.live}}</span><span>{{varde.host}}</span><span>English · 简体中文</span></p>
+            <a class="btn project-cta" href="https://varde.mossyware.com" target="_blank" rel="noopener">{{varde.open}} <span aria-hidden="true">↗</span></a>
           </div>
           <figure class="varde-moss"><img src="{{@root}}assets/varde/moss-{{@code}}.webp" alt="{{varde.mossAlt}}" loading="lazy" width="720" height="{{@mossH}}" /></figure>
         </div>
