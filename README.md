@@ -10,7 +10,7 @@
 
 ---
 
-MossyWare is a small software studio. Our day planner Orbit is in beta on iOS and Android, our team board Varde is at version 0.1, our first game Svalbard Rhapsody is in development, and we build websites and apps for clients.
+MossyWare is a small software studio. Our day planner Orbit (日晷) 1.0 is on the App Store, our team board Varde is live at [varde.mossyware.com](https://varde.mossyware.com), our first game Svalbard Rhapsody is in development, and we build websites and apps for clients.
 
 This repository holds the source of [mossyware.com](https://mossyware.com): a static, bilingual (English / 简体中文) one-page site with no build step and no dependencies.
 
@@ -18,7 +18,7 @@ This repository holds the source of [mossyware.com](https://mossyware.com): a st
 
 ### Orbit: *Plan less. Focus more.*
 
-A day planner for iPhone and Android with time blocks, a focus timer with lo‑fi and singing-bowl sounds generated on the device, and a daily almanac.
+A day planner for iPhone and Android with time blocks, a focus timer with lo‑fi and singing-bowl sounds generated on the device, and a daily almanac. Version 1.0 adds iPhone widgets and Calendar sync, and is on the App Store. On a Chinese home screen it is called 日晷.
 
 <p align="center">
   <img src="docs/orbit/01-tour.jpg" width="190" alt="First-run tour" />
@@ -27,7 +27,7 @@ A day planner for iPhone and Android with time blocks, a focus timer with lo‑f
   <img src="docs/orbit/04-almanac.jpg" width="190" alt="Almanac" />
 </p>
 
-<p align="center"><sub>v0.9.5 · iOS (TestFlight) · Android · English · 简体中文 · 繁體中文</sub></p>
+<p align="center"><sub>v1.0 · on the App Store · iPhone and Android · English · 简体中文 · 繁體中文 · Chinese name 日晷 · <a href="https://mossyware.com/orbit">support</a> · <a href="https://mossyware.com/orbit/privacy">privacy</a></sub></p>
 
 | | |
 |---|---|
@@ -35,7 +35,8 @@ A day planner for iPhone and Android with time blocks, a focus timer with lo‑f
 | **Focus** | An orbit-ring countdown driven by wall-clock time, so it stays right in the background. Optional *lo‑fi* and *singing bowl* soundscapes. Every sound is synthesised on the device with the Web Audio API, so nothing is downloaded. |
 | **Almanac** | A wall-calendar leaf for each day. In Chinese: 宜 / 忌, the twelve double-hours, solar terms, moon phase with a classical verse and a daily 签. In English: moon phase, sun sign, a tarot card, lucky colour and number. |
 | **Reminders** | Local notifications before a block starts and when a focus session ends. |
-| **Privacy** | No server, no analytics. Plans live on the device; export a backup, import it elsewhere, or delete the account. |
+| **Calendar and widgets** | *Add to Calendar* mirrors blocks into a calendar named Orbit, one way. iPhone widgets show the day, the focus timer and the almanac on the Home Screen and Lock Screen. |
+| **Privacy** | Works as a guest with no account. Sync is optional and encrypted on the phone; the server stores ciphertext only. No ads, no analytics. |
 | **Adaptive layout** | A side rail replaces the tab bar on wide windows (iPhone Duo inner display, Split View, tablets) and in landscape. |
 
 <p align="center">
@@ -48,7 +49,7 @@ Built with React 18, Vite and Capacitor 8 for the native shells; Web Audio for a
 
 ### Varde: *a team board that shows what nobody has touched*
 
-A self-hosted team kanban board. It runs on one computer in the office, everyone on the network uses it in the browser, and it keeps working when the connection drops.
+A team kanban board in the browser, live at [varde.mossyware.com](https://varde.mossyware.com): sign up, start a team and invite the others. It keeps working when the connection drops.
 
 <p align="center">
   <img src="docs/varde/hero.jpg" width="820" alt="A Varde board in dark and light mode, with mossy cards and a list over its limit" />
@@ -71,7 +72,7 @@ A self-hosted team kanban board. It runs on one computer in the office, everyone
 | **Lists get heavy** | Give a list a card limit; over it, the list shows its weight instead of blocking you. |
 | **Languages** | English and 简体中文, light and dark mode. |
 
-<p align="center"><sub>v0.1 · self-hosted, local network · React, TypeScript, Node's built-in SQLite. Varde's source is kept private.</sub></p>
+<p align="center"><sub>Live at <a href="https://varde.mossyware.com">varde.mossyware.com</a>, open sign-up · React, TypeScript, Node's built-in SQLite · Varde's source is kept private.</sub></p>
 
 ### Svalbard Rhapsody · 斯瓦尔巴狂想曲
 
@@ -83,7 +84,7 @@ We design and build websites and web and mobile apps, then host and maintain the
 
 | | Client | What we did |
 |---|---|---|
-| <a href="https://tealog.com.au"><img src="docs/cases/tealog.jpg" width="320" alt="TEALOG homepage" /></a> | **TEALOG**<br/>[tealog.com.au](https://tealog.com.au) | Online shop for a Melbourne tea brand that sources directly from Fujian. Brand site, catalogue, checkout and brewing guide. |
+| <a href="https://tealog.com.au"><img src="docs/cases/tealog.jpg" width="320" alt="TEALOG 3.0 homepage: six teas, each written up as a numbered entry" /></a> | **TEALOG 3.0**<br/>[tealog.com.au](https://tealog.com.au) | Online shop for a Melbourne tea brand that sources directly from Fujian. Version 3.0 is a redesign as a tea journal: each tea is a numbered entry, and the brewing guide keeps a log of every steep. |
 | <a href="https://joyful-outdoors.com"><img src="docs/cases/joyful.jpg" width="320" alt="JOYFUL GROUP homepage" /></a> | **JOYFUL GROUP**<br/>[joyful-outdoors.com](https://joyful-outdoors.com) | Company site for an outdoor-wear OEM / ODM manufacturer with factories in China, Myanmar and Bangladesh. |
 
 Get in touch: [marsli2000@outlook.com](mailto:marsli2000@outlook.com)

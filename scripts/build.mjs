@@ -12,6 +12,8 @@ import STRINGS from '../src/strings.mjs';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://mossyware.com/';
 const EMAIL = 'marsli2000@outlook.com';
+// Orbit's App Store page. Leave empty until the link is known; the button only shows once it is set.
+const ORBIT_APP_STORE_URL = '';
 const FONTS = 'https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Geist:wght@400;500;600';
 
 const PAGES = {
@@ -96,6 +98,9 @@ for (const code of ['en', 'zh']) {
     otherLang: PAGES[other].lang,
     otherCode: other,
     code,
+    orbitStore: ORBIT_APP_STORE_URL
+      ? `\n            <a class="btn project-cta" href="${esc(ORBIT_APP_STORE_URL)}" target="_blank" rel="noopener">${esc(STRINGS[code]['orbit.storeCta'])} <span aria-hidden="true">↗</span></a>`
+      : '',
     mossH: code === 'zh' ? '716' : '756',
     fonts: esc(page.fonts),
     email: EMAIL,
