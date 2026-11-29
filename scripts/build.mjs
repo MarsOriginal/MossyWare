@@ -52,6 +52,7 @@ function structuredData(code) {
         logo: SITE + 'brand/png/mark-color-512.png',
         image: SITE + 'brand/og-image.png',
         email: EMAIL,
+        taxID: '48841349708', // ABN
         description: STRINGS.en['meta.desc'],
         areaServed: [{ '@type': 'Country', name: 'Australia' }, 'Worldwide'],
         knowsLanguage: ['en', 'zh'],
