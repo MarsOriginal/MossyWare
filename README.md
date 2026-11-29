@@ -18,7 +18,7 @@ This repository holds the source of [mossyware.com](https://mossyware.com): a st
 
 ### Orbit: *Plan less. Focus more.*
 
-A day planner for iPhone and Android with time blocks, a focus timer with lo‑fi and singing-bowl sounds generated on the device, and a daily almanac. Version 1.0 adds iPhone widgets and Calendar sync, and is on the App Store. On a Chinese home screen it is called 日晷.
+A day planner for iPhone and Android with time blocks, a focus timer with lo‑fi and singing-bowl sounds generated on the device, and a daily almanac. Version 1.0 adds iPhone widgets and Calendar sync, and is [on the App Store](https://apps.apple.com/app/orbit-plan-focus/id6824755213). On a Chinese home screen it is called 日晷.
 
 <p align="center">
   <img src="docs/orbit/01-tour.jpg" width="190" alt="First-run tour" />
@@ -27,7 +27,7 @@ A day planner for iPhone and Android with time blocks, a focus timer with lo‑f
   <img src="docs/orbit/04-almanac.jpg" width="190" alt="Almanac" />
 </p>
 
-<p align="center"><sub>v1.0 · on the App Store · iPhone and Android · English · 简体中文 · 繁體中文 · Chinese name 日晷 · <a href="https://mossyware.com/orbit">support</a> · <a href="https://mossyware.com/orbit/privacy">privacy</a></sub></p>
+<p align="center"><sub>v1.0 · <a href="https://apps.apple.com/app/orbit-plan-focus/id6824755213">on the App Store</a> · iPhone and Android · English · 简体中文 · 繁體中文 · Chinese name 日晷 · <a href="https://mossyware.com/orbit">support</a> · <a href="https://mossyware.com/orbit/privacy">privacy</a></sub></p>
 
 | | |
 |---|---|

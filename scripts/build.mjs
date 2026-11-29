@@ -13,7 +13,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://mossyware.com/';
 const EMAIL = 'marsli2000@outlook.com';
 // Orbit's App Store page. Leave empty until the link is known; the button only shows once it is set.
-const ORBIT_APP_STORE_URL = '';
+const ORBIT_APP_STORE_URL = 'https://apps.apple.com/app/orbit-plan-focus/id6824755213';
 const FONTS = 'https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Geist:wght@400;500;600';
 
 const PAGES = {
