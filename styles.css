@@ -227,6 +227,15 @@ html[lang^="zh"] .project-tagline { font-style: normal; }
 .orbit:hover .ph-r { transform: translate(12px, -54%) rotate(11deg) scale(0.86); }
 .orbit:hover .ph-c { transform: translate(-50%, -52%); }
 
+.stabbur {
+  padding: clamp(28px, 5vw, 64px);
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+.stabbur > p { max-width: 65ch; }
+.stabbur figure { margin: 28px 0 0; }
+.stabbur figure img { display: block; width: 100%; height: auto; border-radius: 12px; }
+
 /* Varde: porcelain, stone and moss, after the app's own materials */
 .varde {
   --varde-moss: #128050;
