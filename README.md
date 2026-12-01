@@ -10,7 +10,7 @@
 
 ---
 
-MossyWare is a small software studio. Our day planner Orbit (日晷) 1.0 is on the App Store, our team board Varde is live at [varde.mossyware.com](https://varde.mossyware.com), our first game Svalbard Rhapsody is in development, and we build websites and apps for clients.
+MossyWare is a small software studio. Our day planner Orbit (日晷) 1.0 is on the App Store, our team board Varde is live at [varde.mossyware.com](https://varde.mossyware.com), our local file-sharing app Stabbur is in preview, our first game Svalbard Rhapsody is in development, and we build websites and apps for clients.
 
 This repository holds the source of [mossyware.com](https://mossyware.com): a static, bilingual (English / 简体中文) one-page site with no build step and no dependencies.
 
@@ -73,6 +73,12 @@ A team kanban board in the browser, live at [varde.mossyware.com](https://varde.
 | **Languages** | English and 简体中文, light and dark mode. |
 
 <p align="center"><sub>Live at <a href="https://varde.mossyware.com">varde.mossyware.com</a>, open sign-up · React, TypeScript, Node's built-in SQLite · Varde's source is kept private.</sub></p>
+
+### Stabbur
+
+Stabbur shares a folder on a Mac or Windows PC with paired browsers on the same local network. Scan a one-time QR code to send a file from your phone. The original stays on the host, so you can download it later from another paired device while the host is awake. Currently in private preview.
+
+![Stabbur on Windows showing stored files and folder controls](docs/stabbur/desktop.jpg)
 
 ### Svalbard Rhapsody · 斯瓦尔巴狂想曲
 
