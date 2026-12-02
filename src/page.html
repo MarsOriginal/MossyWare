@@ -54,13 +54,13 @@
 
   <main>
     <!-- Hero -->
-    <section class="hero">
-      <p class="eyebrow reveal">{{hero.eyebrow}}</p>
-      <h1 class="hero-title reveal">
-        <span>{{hero.l1}}</span><br />
-        <em>{{hero.l2}}</em>
+    <section class="hero" data-enter>
+      <p class="eyebrow enter-up">{{hero.eyebrow}}</p>
+      <h1 class="hero-title">
+        <span class="line"><span>{{hero.l1}}</span></span>
+        <span class="line"><em>{{hero.l2}}</em></span>
       </h1>
-      <div class="hero-foot reveal">
+      <div class="hero-foot enter-up">
         <p class="hero-lede">{{hero.lede}}</p>
         <div class="hero-actions">
           <a class="btn" href="{{@mailto}}">{{hero.cta}}</a>
@@ -87,39 +87,34 @@
 
     <!-- Services -->
     <section id="services" class="section studio">
-      <header class="section-head reveal">
-        <span class="section-no">01</span>
+      <header class="section-head">
         <h2>{{services.title}}</h2>
         <p>{{services.sub}}</p>
       </header>
 
-      <ol class="services reveal">
+      <ol class="services">
         <li>
-          <span class="svc-no">a</span>
           <h3>{{svc.1t}}</h3>
           <p>{{svc.1}}</p>
         </li>
         <li>
-          <span class="svc-no">b</span>
           <h3>{{svc.2t}}</h3>
           <p>{{svc.2}}</p>
         </li>
         <li>
-          <span class="svc-no">c</span>
           <h3>{{svc.3t}}</h3>
           <p>{{svc.3}}</p>
         </li>
         <li>
-          <span class="svc-no">d</span>
           <h3>{{svc.4t}}</h3>
           <p>{{svc.4}}</p>
         </li>
       </ol>
 
       <div id="work" class="cases">
-        <h3 class="cases-title reveal">{{cases.title}}</h3>
+        <h3 class="cases-title">{{cases.title}}</h3>
         <div class="case-grid">
-          <a class="case case-tea reveal" href="https://tealog.com.au" target="_blank" rel="noopener">
+          <a class="case case-tea" href="https://tealog.com.au" target="_blank" rel="noopener">
             <div class="case-art"><img src="{{@root}}assets/cases/tealog-{{@code}}.webp" alt="{{cases.teaAlt}}" loading="lazy" width="1280" height="720" /></div>
             <div class="case-body">
               <p class="case-domain">tealog.com.au</p>
@@ -128,7 +123,7 @@
             </div>
             <span class="case-arrow" aria-hidden="true">↗</span>
           </a>
-          <a class="case case-joy reveal" href="https://joyful-outdoors.com" target="_blank" rel="noopener">
+          <a class="case case-joy" href="https://joyful-outdoors.com" target="_blank" rel="noopener">
             <div class="case-art"><img src="{{@root}}assets/cases/joyful.webp" alt="{{cases.joyAlt}}" loading="lazy" width="1280" height="720" /></div>
             <div class="case-body">
               <p class="case-domain">joyful-outdoors.com</p>
@@ -143,14 +138,13 @@
 
     <!-- Our own products -->
     <section id="products" class="section">
-      <header class="section-head reveal">
-        <span class="section-no">02</span>
+      <header class="section-head">
         <h2>{{products.title}}</h2>
         <p>{{products.sub}}</p>
       </header>
 
       <!-- Orbit -->
-      <article class="project orbit reveal">
+      <article class="project orbit">
         <div class="project-copy">
           <div class="project-id">
             <img src="{{@root}}assets/orbit/icon.png" width="56" height="56" alt="" />
@@ -182,7 +176,7 @@
       </article>
 
       <!-- Varde -->
-      <article class="project varde reveal">
+      <article class="project varde">
         <div class="varde-top">
           <div class="project-copy">
             <div class="project-id">
@@ -208,7 +202,7 @@
         <figure class="varde-shot"><img src="{{@root}}assets/varde/hero-{{@code}}.webp" alt="{{varde.heroAlt}}" loading="lazy" width="1400" height="670" /></figure>
       </article>
 
-      <article id="stabbur" class="project stabbur reveal">
+      <article id="stabbur" class="project stabbur">
         <h3>Stabbur</h3>
         <p class="tag">{{stabbur.kind}}</p>
         <p class="project-tagline">{{stabbur.tagline}}</p>
@@ -217,7 +211,7 @@
       </article>
 
       <!-- Svalbard Rhapsody -->
-      <article class="project svalbard reveal">
+      <article class="project svalbard">
         <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
         <div class="stars" aria-hidden="true"></div>
         <svg class="ridge" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true">
@@ -237,29 +231,30 @@
 
     <!-- FAQ -->
     <section id="faq" class="section faq">
-      <header class="section-head reveal">
-        <span class="section-no">03</span>
+      <header class="section-head">
         <h2>{{faq.title}}</h2>
       </header>
-      <div class="faq-list reveal">
-        <details><summary>{{faq.q1}}</summary><p>{{faq.a1}}</p></details>
-        <details><summary>{{faq.q2}}</summary><p>{{faq.a2}}</p></details>
-        <details><summary>{{faq.q3}}</summary><p>{{faq.a3}}</p></details>
-        <details><summary>{{faq.q4}}</summary><p>{{faq.a4}}</p></details>
-        <details><summary>{{faq.q5}}</summary><p>{{faq.a5}}</p></details>
-      </div>
+      <dl class="faq-list">
+        <div class="qa"><dt>{{faq.q1}}</dt><dd>{{faq.a1}}</dd></div>
+        <div class="qa"><dt>{{faq.q2}}</dt><dd>{{faq.a2}}</dd></div>
+        <div class="qa"><dt>{{faq.q3}}</dt><dd>{{faq.a3}}</dd></div>
+        <div class="qa"><dt>{{faq.q4}}</dt><dd>{{faq.a4}}</dd></div>
+        <div class="qa"><dt>{{faq.q5}}</dt><dd>{{faq.a5}}</dd></div>
+      </dl>
     </section>
 
     <!-- Contact -->
     <section id="contact" class="contact">
       <img class="contact-mark" src="{{@root}}brand/svg/mark-reversed.svg" alt="" width="280" height="280" />
-      <span class="section-no reveal">04</span>
-      <h2 class="contact-title reveal">
+      <h2 class="contact-title">
         <span>{{contact.l1}}</span><br />
         <em>{{contact.l2}}</em>
       </h2>
-      <p class="reveal">{{contact.sub}}</p>
-      <a class="mail reveal" href="{{@mailto}}">{{@email}}</a>
+      <p>{{contact.sub}}</p>
+      <div class="contact-actions">
+        <a class="btn btn-light" href="{{@mailto}}">{{hero.cta}}</a>
+        <a class="mail" href="{{@mailto}}">{{@email}}</a>
+      </div>
     </section>
   </main>
 
@@ -267,7 +262,7 @@
     <img src="{{@root}}brand/svg/horizontal-mono.svg" alt="MossyWare" width="112" height="20" />
     <span>{{foot.tag}}</span>
     <span>© <span id="year">{{@year}}</span> MossyWare · ABN 48 841 349 708</span>
-    <a href="https://github.com/MarsOriginal/MossyWare" target="_blank" rel="noopener">{{foot.src}}</a>
+    <a href="https://github.com/MarsOriginal/MossyWare" target="_blank" rel="noopener"><span>{{foot.src}}</span></a>
   </footer>
 
   <script src="{{@root}}main.js"></script>
