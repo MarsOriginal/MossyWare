@@ -1,8 +1,7 @@
-// MossyWare: language preference and sticky header state.
+// MossyWare: language preference and footer date.
 // Page copy lives in src/strings.mjs; scripts/build.mjs renders / (English) and /zh/ (中文).
 (function () {
   var root = document.documentElement;
-  root.classList.add('js');
 
   function store(key, value) {
     try {
@@ -26,11 +25,6 @@
       location.href = langLink.getAttribute('href') + location.hash;
     }
   });
-
-  var top = document.querySelector('.top');
-  function onScroll() { top.classList.toggle('scrolled', window.scrollY > 8); }
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
 
   document.getElementById('year').textContent = new Date().getFullYear();
 })();

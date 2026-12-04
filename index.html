@@ -60,14 +60,14 @@
           ],
           "hasOfferCatalog": {
             "@type": "OfferCatalog",
-            "name": "Website and app development",
+            "name": "Services",
             "itemListElement": [
               {
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
                   "name": "Business websites",
-                  "description": "Company websites and landing pages that load fast, work well on phones and are set up for Google search. English, Chinese or bilingual.",
+                  "description": "Company sites and landing pages in English, Chinese or both, built for phones and search.",
                   "provider": {
                     "@id": "https://mossyware.com/#org"
                   }
@@ -78,7 +78,7 @@
                 "itemOffered": {
                   "@type": "Service",
                   "name": "Online shops",
-                  "description": "Product catalogue, cart, checkout and payments, like the TEALOG shop below.",
+                  "description": "From the product catalogue to the cart, checkout and payments.",
                   "provider": {
                     "@id": "https://mossyware.com/#org"
                   }
@@ -88,8 +88,8 @@
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
-                  "name": "Export websites for manufacturers",
-                  "description": "English B2B websites for factories and exporters that show overseas buyers your products, factories and production capacity, like JOYFUL below.",
+                  "name": "Export websites",
+                  "description": "English-language sites where overseas buyers can see your products, factories and production capacity.",
                   "provider": {
                     "@id": "https://mossyware.com/#org"
                   }
@@ -100,7 +100,7 @@
                 "itemOffered": {
                   "@type": "Service",
                   "name": "Web and mobile apps",
-                  "description": "Booking, ordering and internal tools for the web, iOS and Android. We build and run our own apps the same way.",
+                  "description": "Booking systems, ordering apps and internal tools for the web, iOS and Android.",
                   "provider": {
                     "@id": "https://mossyware.com/#org"
                   }
@@ -151,10 +151,10 @@
             },
             {
               "@type": "Question",
-              "name": "Where are you based? Do you work remotely?",
+              "name": "Can we work together remotely?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "We work remotely with clients across Australia and overseas, by email and video call."
+                "text": "Yes. We work with clients across Australia and overseas by email and video call."
               }
             },
             {
@@ -162,7 +162,7 @@
               "name": "Can you build a website in both English and Chinese?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. We write and check both languages ourselves, and set the site up so each language can be found on Google."
+                "text": "Yes. We write and check both versions ourselves. Each language has its own pages that Google can index."
               }
             },
             {
@@ -170,7 +170,7 @@
               "name": "Will my website show up on Google?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Every site we build comes with the basics: page titles and descriptions, a sitemap, structured data, fast loading and a mobile layout. Ranking for competitive searches also takes content and time, and we’ll tell you what is realistic."
+                "text": "We set up page titles, descriptions, a sitemap and structured data, and build for fast loading on phones. Ranking for competitive searches also takes content and time."
               }
             },
             {
@@ -188,237 +188,117 @@
   </script>
 </head>
 <body>
-  <a class="skip" href="#services">Skip to content</a>
-
+  <a class="skip" href="#content">Skip to content</a>
   <header class="top">
-    <a class="brand" href="./">
-      <img src="brand/svg/horizontal-color.svg" alt="MossyWare" width="134" height="24" />
-    </a>
-    <nav class="nav" aria-label="Primary">
+    <a class="brand" href="./"><img src="brand/svg/horizontal-color.svg" alt="MossyWare" width="134" height="24" /></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#work">Client work</a>
       <a href="#services">Services</a>
       <a href="#products">Our apps</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="lang" href="zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang-to="zh" aria-label="中文版">
-      <span data-lang="en">EN</span><span class="lang-sep">/</span><span data-lang="zh">中</span>
-    </a>
+    <a class="lang" href="zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang-to="zh">中文</a>
   </header>
 
-  <main>
-    <!-- Hero -->
-    <section class="hero" data-enter>
-      <p class="eyebrow enter-up">Website &amp; app development · Australia and remote</p>
-      <h1 class="hero-title">
-        <span class="line"><span>Websites and apps,</span></span>
-        <span class="line"><em>built for your business.</em></span>
-      </h1>
-      <div class="hero-foot enter-up">
-        <p class="hero-lede">MossyWare is a small development studio working with clients across Australia and overseas. We build company websites, online shops, export websites for manufacturers, and web and mobile apps, in English, Chinese or both.</p>
-        <div class="hero-actions">
-          <a class="btn" href="mailto:marsli2000@outlook.com?subject=Website%20enquiry">Get a quote</a>
-          <a class="scroll-cue" href="#work">
-            <span>See client work</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m0 0-6-6m6 6 6-6" /></svg>
-          </a>
-        </div>
-      </div>
-      <svg class="hero-moss" viewBox="0 0 600 600" aria-hidden="true">
-        <defs>
-          <radialGradient id="mg" cx="50%" cy="50%" r="50%">
-            <stop offset="0" stop-color="var(--lichen)" stop-opacity=".55" />
-            <stop offset="1" stop-color="var(--lichen)" stop-opacity="0" />
-          </radialGradient>
-        </defs>
-        <circle cx="300" cy="300" r="300" fill="url(#mg)" />
-        <g class="spores">
-          <circle cx="210" cy="250" r="5" /><circle cx="380" cy="190" r="3" /><circle cx="330" cy="400" r="4" />
-          <circle cx="160" cy="380" r="2.5" /><circle cx="440" cy="330" r="2" /><circle cx="270" cy="150" r="2" />
-        </g>
-      </svg>
-    </section>
-
-    <!-- Services -->
-    <section id="services" class="section studio">
-      <header class="section-head">
-        <h2>Website and app development</h2>
-        <p>Design, development, hosting and updates after launch, all handled by the same small team. You talk directly to the developer, in English or Chinese.</p>
-      </header>
-
-      <ol class="services">
-        <li>
-          <h3>Business websites</h3>
-          <p>Company websites and landing pages that load fast, work well on phones and are set up for Google search. English, Chinese or bilingual.</p>
-        </li>
-        <li>
-          <h3>Online shops</h3>
-          <p>Product catalogue, cart, checkout and payments, like the TEALOG shop below.</p>
-        </li>
-        <li>
-          <h3>Export websites for manufacturers</h3>
-          <p>English B2B websites for factories and exporters that show overseas buyers your products, factories and production capacity, like JOYFUL below.</p>
-        </li>
-        <li>
-          <h3>Web and mobile apps</h3>
-          <p>Booking, ordering and internal tools for the web, iOS and Android. We build and run our own apps the same way.</p>
-        </li>
-      </ol>
-
-      <div id="work" class="cases">
-        <h3 class="cases-title">Client sites we built</h3>
-        <div class="case-grid">
-          <a class="case case-tea" href="https://tealog.com.au" target="_blank" rel="noopener">
-            <div class="case-art"><img src="assets/cases/tealog-en.webp" alt="TEALOG 3.0 homepage: six teas, each written up as a numbered entry" loading="lazy" width="1280" height="720" /></div>
-            <div class="case-body">
-              <p class="case-domain">tealog.com.au</p>
-              <h4>TEALOG <span class="case-ver">3.0</span></h4>
-              <p>Online shop for a Melbourne tea brand that sources directly from Fujian. Version 3.0 is a redesign as a tea journal: each tea is a numbered entry, and the brewing guide keeps a log of every steep.</p>
-            </div>
-            <span class="case-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a class="case case-joy" href="https://joyful-outdoors.com" target="_blank" rel="noopener">
-            <div class="case-art"><img src="assets/cases/joyful.webp" alt="JOYFUL outdoor clothing manufacturer website, designed and built by MossyWare" loading="lazy" width="1280" height="720" /></div>
-            <div class="case-body">
-              <p class="case-domain">joyful-outdoors.com</p>
-              <h4>JOYFUL</h4>
-              <p>English company website for an outdoor clothing manufacturer (OEM / ODM) with factories in China, Myanmar and Bangladesh.</p>
-            </div>
-            <span class="case-arrow" aria-hidden="true">↗</span>
-          </a>
-        </div>
+  <main id="content" class="studio-page">
+    <section class="intro">
+      <h1>Websites, shops <em>and apps.</em></h1>
+      <div class="intro-copy">
+        <p>We’re a small software studio. We design and build for businesses in Australia and overseas, working in English and Chinese.</p>
+        <a class="btn" href="mailto:marsli2000@outlook.com?subject=Website%20enquiry">Get a quote</a>
       </div>
     </section>
 
-    <!-- Our own products -->
-    <section id="products" class="section">
-      <header class="section-head">
-        <h2>Our own apps</h2>
-        <p>Besides client work, we build and run our own products.</p>
-      </header>
-
-      <!-- Orbit -->
-      <article class="project orbit">
-        <div class="project-copy">
-          <div class="project-id">
-            <img src="assets/orbit/icon.png" width="56" height="56" alt="" />
-            <div>
-              <h3>Orbit</h3>
-              <p class="tag">Day planner for iPhone and Android</p>
-            </div>
-          </div>
-          <p class="project-tagline">Plan less. Focus more.</p>
-          <p>Orbit lays out your day as time blocks on a timeline, runs a focus timer with built-in lo‑fi and singing-bowl sounds, and keeps an almanac page for each day. Version 1.0 adds iPhone widgets and Calendar sync, and is now on the App Store.</p>
-          <ul class="features">
-            <li><b>Day</b><span>Drag blocks onto the timeline, then move or resize them.</span></li>
-            <li><b>Focus</b><span>A countdown ring with optional background sound, generated on the phone.</span></li>
-            <li><b>Almanac</b><span>Moon phase and tarot in English; 宜忌, solar terms and a daily 签 in Chinese.</span></li>
-            <li><b>Private</b><span>Works as a guest, with no account. Sync is optional and encrypted on the phone. No ads, no analytics.</span></li>
-          </ul>
-          <p class="meta"><span>v1.0</span><span>On the App Store</span><span>English · 简体 · 繁體</span></p>
-            <a class="btn project-cta" href="https://apps.apple.com/app/orbit-plan-focus/id6824755213" target="_blank" rel="noopener">Download on the App Store <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="orbit-stage">
-          <svg class="rings" viewBox="0 0 500 500" aria-hidden="true">
-            <circle cx="250" cy="250" r="240" /><circle cx="250" cy="250" r="180" /><circle cx="250" cy="250" r="120" />
-            <g class="planet p1"><circle cx="250" cy="10" r="7" /></g>
-            <g class="planet p2"><circle cx="250" cy="70" r="5" /></g>
-          </svg>
-          <figure class="phone ph-l" aria-hidden="true"><img src="assets/orbit/04-almanac.webp" alt="" loading="lazy" width="540" height="1200" /></figure>
-          <figure class="phone ph-c"><img src="assets/orbit/02-day.webp" alt="Orbit day planner app, day view" loading="lazy" width="540" height="1200" /></figure>
-          <figure class="phone ph-r" aria-hidden="true"><img src="assets/orbit/03-focus.webp" alt="" loading="lazy" width="540" height="1200" /></figure>
-        </div>
-      </article>
-
-      <!-- Varde -->
-      <article class="project varde">
-        <div class="varde-top">
-          <div class="project-copy">
-            <div class="project-id">
-              <img class="varde-mark" src="assets/varde/mark.svg" width="56" height="56" alt="" />
-              <div>
-                <h3>Varde</h3>
-                <p class="tag">Team kanban board in the browser</p>
-              </div>
-            </div>
-            <p class="project-tagline">A team board that shows what nobody has touched.</p>
-            <p>Varde is Norwegian for a cairn, the pile of stones that marks a path. Each card is a stone, and a card left alone long enough starts to grow moss. It is live at varde.mossyware.com: sign up, start a team and invite the others.</p>
-            <ul class="features">
-              <li><b>Moss</b><span>Cards nobody has touched for 7, 14 or 30 days grow a band of moss and show how long they have been idle.</span></li>
-              <li><b>Weekly review</b><span>Go through every mossy card once a week: keep going, look again in a week, or archive.</span></li>
-              <li><b>Works offline</b><span>Changes are kept on the device when the network drops and sync when it is back.</span></li>
-              <li><b>One-line cards</b><span>Type “fix pump seal by friday @sam #urgent” to get a card with a due date, a person and a label.</span></li>
-            </ul>
-            <p class="meta"><span class="live"><span class="pulse"></span>Live</span><span>Web · any browser</span><span>English · 简体中文</span></p>
-            <a class="btn project-cta" href="https://varde.mossyware.com" target="_blank" rel="noopener">Open Varde <span aria-hidden="true">↗</span></a>
-          </div>
-          <figure class="varde-moss"><img src="assets/varde/moss-en.webp" alt="Three Varde cards with moss bands, idle for 40, 18 and 9 days" loading="lazy" width="720" height="756" /></figure>
-        </div>
-        <figure class="varde-shot"><img src="assets/varde/hero-en.webp" alt="A Varde board in dark and light mode, with mossy cards and a list over its limit" loading="lazy" width="1400" height="670" /></figure>
-      </article>
-
-      <article id="stabbur" class="project stabbur">
-        <h3>Stabbur</h3>
-        <p class="tag">Local file sharing · macOS and Windows · Preview</p>
-        <p class="project-tagline">Save a video from your phone. Pick up the original on your laptop.</p>
-        <p>Choose a folder on your Mac or Windows PC, then scan a one-time QR code to pair a browser on the same network. Files stay in that folder, ready to download while the host is awake. Your phone only needs a browser and no account.</p>
-        <figure><img src="assets/stabbur/desktop-en.webp" alt="Stabbur on Windows showing stored files, download status and shared folder controls" loading="lazy" width="1440" height="932" /></figure>
-      </article>
-
-      <!-- Svalbard Rhapsody -->
-      <article class="project svalbard">
-        <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
-        <div class="stars" aria-hidden="true"></div>
-        <svg class="ridge" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true">
-          <path d="M0 200V128l90-46 70 30 110-78 80 52 60-22 120 70 90-40 110 56 80-34 120 50 90-44 90 38 90-18v58Z" />
-          <path class="ridge-front" d="M0 200v-38l120-24 100 30 140-46 120 40 130-26 110 32 140-36 110 26 130-18 100 22v38Z" />
-        </svg>
-        <div class="svalbard-copy">
-          <p class="coords">78°13′ N · 15°38′ E</p>
-          <h3>Svalbard <em>Rhapsody</em></h3>
-          <p class="svalbard-cn" lang="zh-Hans">斯瓦尔巴狂想曲</p>
-          <p class="project-tagline">Our first game.</p>
-          <p>Named after the Arctic islands of Svalbard. More details soon.</p>
-          <p class="status"><span class="pulse"></span><span>In development</span></p>
-        </div>
-      </article>
+    <section id="work">
+      <h2 class="work-heading">Client work</h2>
+      <div class="case-grid">
+        <article>
+          <a class="case-link" href="https://tealog.com.au" target="_blank" rel="noopener">
+            <div class="case-art tea"><img src="assets/cases/tealog-en.webp" alt="TEALOG 3.0 homepage: six teas, each written up as a numbered entry" width="1280" height="720" /></div>
+            <h3>TEALOG <span class="arrow" aria-hidden="true"></span></h3>
+          </a>
+          <p>A shop for a Melbourne tea brand sourcing from Fujian. We designed its third edition as a tea journal, with a numbered entry for each tea and a brewing guide that records each steep.</p>
+        </article>
+        <article>
+          <a class="case-link" href="https://joyful-outdoors.com" target="_blank" rel="noopener">
+            <div class="case-art joyful"><img src="assets/cases/joyful.webp" alt="JOYFUL outdoor clothing manufacturer website, designed and built by MossyWare" width="1280" height="720" /></div>
+            <h3>JOYFUL <span class="arrow" aria-hidden="true"></span></h3>
+          </a>
+          <p>An English-language site for an outdoor clothing manufacturer. Buyers can explore its garment range and factories in China, Myanmar and Bangladesh.</p>
+        </article>
+      </div>
     </section>
 
-    <!-- FAQ -->
-    <section id="faq" class="section faq">
-      <header class="section-head">
-        <h2>Questions</h2>
-      </header>
-      <dl class="faq-list">
-        <div class="qa"><dt>How much does a website cost?</dt><dd>It depends on the number of pages, the features and the languages. Email us a short description and we’ll reply with a quote within two working days.</dd></div>
-        <div class="qa"><dt>Where are you based? Do you work remotely?</dt><dd>We work remotely with clients across Australia and overseas, by email and video call.</dd></div>
-        <div class="qa"><dt>Can you build a website in both English and Chinese?</dt><dd>Yes. We write and check both languages ourselves, and set the site up so each language can be found on Google.</dd></div>
-        <div class="qa"><dt>Will my website show up on Google?</dt><dd>Every site we build comes with the basics: page titles and descriptions, a sitemap, structured data, fast loading and a mobile layout. Ranking for competitive searches also takes content and time, and we’ll tell you what is realistic.</dd></div>
-        <div class="qa"><dt>Can you host and maintain the website after launch?</dt><dd>Yes. We can register the domain, host the site and make changes when you need them, or hand everything over to you.</dd></div>
+    <section id="services" class="split-section">
+      <header><h2>Services</h2><p>You work directly with the developers, from the first sketches to updates after launch.</p></header>
+      <dl class="service-list">
+        <div><dt>Business websites</dt><dd>Company sites and landing pages in English, Chinese or both, built for phones and search.</dd></div>
+        <div><dt>Online shops</dt><dd>From the product catalogue to the cart, checkout and payments.</dd></div>
+        <div><dt>Export websites</dt><dd>English-language sites where overseas buyers can see your products, factories and production capacity.</dd></div>
+        <div><dt>Web and mobile apps</dt><dd>Booking systems, ordering apps and internal tools for the web, iOS and Android.</dd></div>
       </dl>
     </section>
 
-    <!-- Contact -->
-    <section id="contact" class="contact">
-      <img class="contact-mark" src="brand/svg/mark-reversed.svg" alt="" width="280" height="280" />
-      <h2 class="contact-title">
-        <span>Need a website or app?</span><br />
-        <em>Email us for a quote.</em>
-      </h2>
-      <p>Tell us what you need, and your timeline and budget if you have them. We reply within two working days.</p>
-      <div class="contact-actions">
-        <a class="btn btn-light" href="mailto:marsli2000@outlook.com?subject=Website%20enquiry">Get a quote</a>
-        <a class="mail" href="mailto:marsli2000@outlook.com?subject=Website%20enquiry">marsli2000@outlook.com</a>
+    <section id="products" class="catalogue">
+      <h2>From the studio</h2>
+      <article class="app-row">
+        <div class="app-copy">
+          <h3>Orbit</h3>
+          <p class="app-kind">Day planner for iPhone and Android</p>
+          <p>Drag time blocks onto your day, put on the singing-bowl timer, or open today’s almanac. Orbit works without an account. The iPhone app also has widgets and Calendar sync.</p>
+          <div class="app-links">
+            <a href="https://apps.apple.com/app/orbit-plan-focus/id6824755213" target="_blank" rel="noopener">Download on the App Store <span class="arrow" aria-hidden="true"></span></a>
+            <a href="orbit/">App details &amp; support</a>
+          </div>
+        </div>
+        <div class="app-art orbit-views">
+          <img src="assets/orbit/02-day.webp" alt="Orbit day planner app, day view" loading="lazy" width="540" height="1200" />
+          <img src="assets/orbit/03-focus.webp" alt="Orbit’s focus timer" loading="lazy" width="540" height="1200" />
+          <img src="assets/orbit/04-almanac.webp" alt="A daily almanac page in Orbit" loading="lazy" width="540" height="1200" />
+        </div>
+      </article>
+      <article class="app-row">
+        <div class="app-copy">
+          <h3>Varde</h3>
+          <p class="app-kind">Team kanban board in the browser</p>
+          <p>When a task sits untouched for a week, moss starts to grow along its card. A weekly review brings those cards together so the team can decide what to pick up or archive. Edits sync when you’re back online.</p>
+          <div class="app-links"><a href="https://varde.mossyware.com" target="_blank" rel="noopener">Open Varde <span class="arrow" aria-hidden="true"></span></a></div>
+        </div>
+        <div class="app-art"><img src="assets/varde/hero-en.webp" alt="A Varde board in dark and light mode, with mossy cards and a list over its limit" loading="lazy" width="1400" height="670" /></div>
+      </article>
+      <article id="stabbur" class="app-row">
+        <div class="app-copy">
+          <h3>Stabbur</h3>
+          <p class="app-kind">Local file sharing · Private preview</p>
+          <p>Share a folder on your Mac or Windows PC. Scan a QR code on the same network to send a file from your phone’s browser. The original stays on the computer, ready for any paired device while the computer is awake.</p>
+        </div>
+        <div class="app-art"><img src="assets/stabbur/desktop-en.webp" alt="Stabbur on Windows showing stored files, download status and shared folder controls" loading="lazy" width="1440" height="932" /></div>
+      </article>
+      <article class="game-row"><h3>Svalbard Rhapsody</h3><p>Our first game, named after the Arctic islands of Svalbard. In development.</p></article>
+    </section>
+
+    <section id="faq" class="split-section">
+      <h2>Questions</h2>
+      <div class="questions">
+        <details><summary>How much does a website cost?</summary><p>It depends on the number of pages, the features and the languages. Email us a short description and we’ll reply with a quote within two working days.</p></details>
+        <details><summary>Can we work together remotely?</summary><p>Yes. We work with clients across Australia and overseas by email and video call.</p></details>
+        <details><summary>Can you build a website in both English and Chinese?</summary><p>Yes. We write and check both versions ourselves. Each language has its own pages that Google can index.</p></details>
+        <details><summary>Will my website show up on Google?</summary><p>We set up page titles, descriptions, a sitemap and structured data, and build for fast loading on phones. Ranking for competitive searches also takes content and time.</p></details>
+        <details><summary>Can you host and maintain the website after launch?</summary><p>Yes. We can register the domain, host the site and make changes when you need them, or hand everything over to you.</p></details>
       </div>
+    </section>
+    <section id="contact" class="contact">
+      <h2>Ask for a quote</h2>
+      <div><p>Tell us what you’d like to build. Include your budget or launch date if you have one. We’ll reply within two working days.</p><a class="mail" href="mailto:marsli2000@outlook.com?subject=Website%20enquiry">marsli2000@outlook.com</a></div>
     </section>
   </main>
 
   <footer class="foot">
     <img src="brand/svg/horizontal-mono.svg" alt="MossyWare" width="112" height="20" />
-    <span>Website &amp; app development · Australia and remote</span>
     <span>© <span id="year">2026</span> MossyWare · ABN 48 841 349 708</span>
-    <a href="https://github.com/MarsOriginal/MossyWare" target="_blank" rel="noopener"><span>Source on GitHub</span></a>
+    <a href="https://github.com/MarsOriginal/MossyWare" target="_blank" rel="noopener">Source on GitHub</a>
   </footer>
-
   <script src="main.js"></script>
 </body>
 </html>

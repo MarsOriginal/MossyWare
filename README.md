@@ -107,7 +107,7 @@ zh/index.html     Chinese page, https://mossyware.com/zh/     (generated)
 sitemap.xml       both pages with hreflang alternates           (generated)
 robots.txt        points crawlers at the sitemap
 styles.css        design tokens, layout, animations
-main.js           language preference, scroll reveals
+main.js           language preference and footer date
 assets/           Orbit icon and screenshots, client-site screenshots
 brand/            logo kit (see below), favicon.svg, og-image.png
 docs/             images for this README
@@ -124,7 +124,7 @@ python3 -m http.server 8000       # preview at http://localhost:8000 and /zh/
 
 Every key must exist in both languages; the build stops if one is missing.
 
-**Languages:** English lives at `/` and Chinese at `/zh/`, each a complete static page, so search engines index both. They point at each other with `hreflang` tags. On a first visit, a browser set to Chinese is sent from `/` to `/zh/`. Once a visitor uses the EN / 中 switch, their choice is remembered.
+**Languages:** English lives at `/` and Chinese at `/zh/`, each a complete static page, so search engines index both. They point at each other with `hreflang` tags. On a first visit, a browser set to Chinese is sent from `/` to `/zh/`. Once a visitor uses the language switch, their choice is remembered.
 
 **SEO:** each page has its own title, description, canonical URL and Open Graph tags. They also carry JSON-LD structured data covering the organisation, its services, the page and the FAQ. The sitemap is listed in `robots.txt`.
 

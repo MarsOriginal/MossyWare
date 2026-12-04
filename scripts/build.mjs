@@ -94,15 +94,15 @@ for (const code of ['en', 'zh']) {
     url: SITE + page.path,
     enUrl: SITE,
     zhUrl: SITE + 'zh/',
-    home: page.root || './',
+    home: './',
     otherHref: other === 'zh' ? page.root + 'zh/' : page.root,
     otherLang: PAGES[other].lang,
     otherCode: other,
     code,
     orbitStore: ORBIT_APP_STORE_URL
-      ? `\n            <a class="btn project-cta" href="${esc(ORBIT_APP_STORE_URL)}" target="_blank" rel="noopener">${esc(STRINGS[code]['orbit.storeCta'])} <span aria-hidden="true">↗</span></a>`
+      ? `\n            <a href="${esc(ORBIT_APP_STORE_URL)}" target="_blank" rel="noopener">${esc(STRINGS[code]['orbit.storeCta'])} <span class="arrow" aria-hidden="true"></span></a>`
       : '',
-    mossH: code === 'zh' ? '716' : '756',
+    orbitAnchor: code === 'zh' ? '#zh-Hans' : '',
     fonts: esc(page.fonts),
     email: EMAIL,
     mailto: esc(`mailto:${EMAIL}?subject=${encodeURIComponent(STRINGS[code]['contact.subject'])}`),

@@ -35,236 +35,116 @@
   </script>
 </head>
 <body>
-  <a class="skip" href="#services">{{skip}}</a>
-
+  <a class="skip" href="#content">{{skip}}</a>
   <header class="top">
-    <a class="brand" href="{{@home}}">
-      <img src="{{@root}}brand/svg/horizontal-color.svg" alt="MossyWare" width="134" height="24" />
-    </a>
-    <nav class="nav" aria-label="Primary">
+    <a class="brand" href="{{@home}}"><img src="{{@root}}brand/svg/horizontal-color.svg" alt="MossyWare" width="134" height="24" /></a>
+    <nav class="nav" aria-label="{{nav.label}}">
+      <a href="#work">{{cases.title}}</a>
       <a href="#services">{{nav.services}}</a>
       <a href="#products">{{nav.products}}</a>
       <a href="#faq">{{nav.faq}}</a>
       <a href="#contact">{{nav.contact}}</a>
     </nav>
-    <a class="lang" href="{{@otherHref}}" hreflang="{{@otherLang}}" lang="{{@otherLang}}" data-lang-to="{{@otherCode}}" aria-label="{{lang.label}}">
-      <span data-lang="en">EN</span><span class="lang-sep">/</span><span data-lang="zh">中</span>
-    </a>
+    <a class="lang" href="{{@otherHref}}" hreflang="{{@otherLang}}" lang="{{@otherLang}}" data-lang-to="{{@otherCode}}">{{lang.label}}</a>
   </header>
 
-  <main>
-    <!-- Hero -->
-    <section class="hero" data-enter>
-      <p class="eyebrow enter-up">{{hero.eyebrow}}</p>
-      <h1 class="hero-title">
-        <span class="line"><span>{{hero.l1}}</span></span>
-        <span class="line"><em>{{hero.l2}}</em></span>
-      </h1>
-      <div class="hero-foot enter-up">
-        <p class="hero-lede">{{hero.lede}}</p>
-        <div class="hero-actions">
-          <a class="btn" href="{{@mailto}}">{{hero.cta}}</a>
-          <a class="scroll-cue" href="#work">
-            <span>{{hero.cue}}</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m0 0-6-6m6 6 6-6" /></svg>
-          </a>
-        </div>
-      </div>
-      <svg class="hero-moss" viewBox="0 0 600 600" aria-hidden="true">
-        <defs>
-          <radialGradient id="mg" cx="50%" cy="50%" r="50%">
-            <stop offset="0" stop-color="var(--lichen)" stop-opacity=".55" />
-            <stop offset="1" stop-color="var(--lichen)" stop-opacity="0" />
-          </radialGradient>
-        </defs>
-        <circle cx="300" cy="300" r="300" fill="url(#mg)" />
-        <g class="spores">
-          <circle cx="210" cy="250" r="5" /><circle cx="380" cy="190" r="3" /><circle cx="330" cy="400" r="4" />
-          <circle cx="160" cy="380" r="2.5" /><circle cx="440" cy="330" r="2" /><circle cx="270" cy="150" r="2" />
-        </g>
-      </svg>
-    </section>
-
-    <!-- Services -->
-    <section id="services" class="section studio">
-      <header class="section-head">
-        <h2>{{services.title}}</h2>
-        <p>{{services.sub}}</p>
-      </header>
-
-      <ol class="services">
-        <li>
-          <h3>{{svc.1t}}</h3>
-          <p>{{svc.1}}</p>
-        </li>
-        <li>
-          <h3>{{svc.2t}}</h3>
-          <p>{{svc.2}}</p>
-        </li>
-        <li>
-          <h3>{{svc.3t}}</h3>
-          <p>{{svc.3}}</p>
-        </li>
-        <li>
-          <h3>{{svc.4t}}</h3>
-          <p>{{svc.4}}</p>
-        </li>
-      </ol>
-
-      <div id="work" class="cases">
-        <h3 class="cases-title">{{cases.title}}</h3>
-        <div class="case-grid">
-          <a class="case case-tea" href="https://tealog.com.au" target="_blank" rel="noopener">
-            <div class="case-art"><img src="{{@root}}assets/cases/tealog-{{@code}}.webp" alt="{{cases.teaAlt}}" loading="lazy" width="1280" height="720" /></div>
-            <div class="case-body">
-              <p class="case-domain">tealog.com.au</p>
-              <h4>TEALOG <span class="case-ver">3.0</span></h4>
-              <p>{{cases.tea}}</p>
-            </div>
-            <span class="case-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a class="case case-joy" href="https://joyful-outdoors.com" target="_blank" rel="noopener">
-            <div class="case-art"><img src="{{@root}}assets/cases/joyful.webp" alt="{{cases.joyAlt}}" loading="lazy" width="1280" height="720" /></div>
-            <div class="case-body">
-              <p class="case-domain">joyful-outdoors.com</p>
-              <h4>JOYFUL</h4>
-              <p>{{cases.joy}}</p>
-            </div>
-            <span class="case-arrow" aria-hidden="true">↗</span>
-          </a>
-        </div>
+  <main id="content" class="studio-page">
+    <section class="intro">
+      <h1>{{hero.l1}} <em>{{hero.l2}}</em></h1>
+      <div class="intro-copy">
+        <p>{{hero.lede}}</p>
+        <a class="btn" href="{{@mailto}}">{{hero.cta}}</a>
       </div>
     </section>
 
-    <!-- Our own products -->
-    <section id="products" class="section">
-      <header class="section-head">
-        <h2>{{products.title}}</h2>
-        <p>{{products.sub}}</p>
-      </header>
-
-      <!-- Orbit -->
-      <article class="project orbit">
-        <div class="project-copy">
-          <div class="project-id">
-            <img src="{{@root}}assets/orbit/icon.png" width="56" height="56" alt="" />
-            <div>
-              <h3>Orbit</h3>
-              <p class="tag">{{orbit.kind}}</p>
-            </div>
-          </div>
-          <p class="project-tagline">{{orbit.tagline}}</p>
-          <p>{{orbit.desc}}</p>
-          <ul class="features">
-            <li><b>{{orbit.f1t}}</b><span>{{orbit.f1}}</span></li>
-            <li><b>{{orbit.f2t}}</b><span>{{orbit.f2}}</span></li>
-            <li><b>{{orbit.f3t}}</b><span>{{orbit.f3}}</span></li>
-            <li><b>{{orbit.f4t}}</b><span>{{orbit.f4}}</span></li>
-          </ul>
-          <p class="meta"><span>v1.0</span><span>{{orbit.store}}</span><span>English · 简体 · 繁體</span></p>{{@orbitStore}}
-        </div>
-        <div class="orbit-stage">
-          <svg class="rings" viewBox="0 0 500 500" aria-hidden="true">
-            <circle cx="250" cy="250" r="240" /><circle cx="250" cy="250" r="180" /><circle cx="250" cy="250" r="120" />
-            <g class="planet p1"><circle cx="250" cy="10" r="7" /></g>
-            <g class="planet p2"><circle cx="250" cy="70" r="5" /></g>
-          </svg>
-          <figure class="phone ph-l" aria-hidden="true"><img src="{{@root}}assets/orbit/04-almanac.webp" alt="" loading="lazy" width="540" height="1200" /></figure>
-          <figure class="phone ph-c"><img src="{{@root}}assets/orbit/02-day.webp" alt="{{orbit.alt}}" loading="lazy" width="540" height="1200" /></figure>
-          <figure class="phone ph-r" aria-hidden="true"><img src="{{@root}}assets/orbit/03-focus.webp" alt="" loading="lazy" width="540" height="1200" /></figure>
-        </div>
-      </article>
-
-      <!-- Varde -->
-      <article class="project varde">
-        <div class="varde-top">
-          <div class="project-copy">
-            <div class="project-id">
-              <img class="varde-mark" src="{{@root}}assets/varde/mark.svg" width="56" height="56" alt="" />
-              <div>
-                <h3>Varde</h3>
-                <p class="tag">{{varde.kind}}</p>
-              </div>
-            </div>
-            <p class="project-tagline">{{varde.tagline}}</p>
-            <p>{{varde.desc}}</p>
-            <ul class="features">
-              <li><b>{{varde.f1t}}</b><span>{{varde.f1}}</span></li>
-              <li><b>{{varde.f2t}}</b><span>{{varde.f2}}</span></li>
-              <li><b>{{varde.f3t}}</b><span>{{varde.f3}}</span></li>
-              <li><b>{{varde.f4t}}</b><span>{{varde.f4}}</span></li>
-            </ul>
-            <p class="meta"><span class="live"><span class="pulse"></span>{{varde.live}}</span><span>{{varde.host}}</span><span>English · 简体中文</span></p>
-            <a class="btn project-cta" href="https://varde.mossyware.com" target="_blank" rel="noopener">{{varde.open}} <span aria-hidden="true">↗</span></a>
-          </div>
-          <figure class="varde-moss"><img src="{{@root}}assets/varde/moss-{{@code}}.webp" alt="{{varde.mossAlt}}" loading="lazy" width="720" height="{{@mossH}}" /></figure>
-        </div>
-        <figure class="varde-shot"><img src="{{@root}}assets/varde/hero-{{@code}}.webp" alt="{{varde.heroAlt}}" loading="lazy" width="1400" height="670" /></figure>
-      </article>
-
-      <article id="stabbur" class="project stabbur">
-        <h3>Stabbur</h3>
-        <p class="tag">{{stabbur.kind}}</p>
-        <p class="project-tagline">{{stabbur.tagline}}</p>
-        <p>{{stabbur.desc}}</p>
-        <figure><img src="{{@root}}assets/stabbur/desktop-{{@code}}.webp" alt="{{stabbur.alt}}" loading="lazy" width="1440" height="932" /></figure>
-      </article>
-
-      <!-- Svalbard Rhapsody -->
-      <article class="project svalbard">
-        <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
-        <div class="stars" aria-hidden="true"></div>
-        <svg class="ridge" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true">
-          <path d="M0 200V128l90-46 70 30 110-78 80 52 60-22 120 70 90-40 110 56 80-34 120 50 90-44 90 38 90-18v58Z" />
-          <path class="ridge-front" d="M0 200v-38l120-24 100 30 140-46 120 40 130-26 110 32 140-36 110 26 130-18 100 22v38Z" />
-        </svg>
-        <div class="svalbard-copy">
-          <p class="coords">78°13′ N · 15°38′ E</p>
-          <h3>Svalbard <em>Rhapsody</em></h3>
-          <p class="svalbard-cn" lang="zh-Hans">斯瓦尔巴狂想曲</p>
-          <p class="project-tagline">{{sv.tagline}}</p>
-          <p>{{sv.desc}}</p>
-          <p class="status"><span class="pulse"></span><span>{{sv.status}}</span></p>
-        </div>
-      </article>
+    <section id="work">
+      <h2 class="work-heading">{{cases.title}}</h2>
+      <div class="case-grid">
+        <article>
+          <a class="case-link" href="https://tealog.com.au" target="_blank" rel="noopener">
+            <div class="case-art tea"><img src="{{@root}}assets/cases/tealog-{{@code}}.webp" alt="{{cases.teaAlt}}" width="1280" height="720" /></div>
+            <h3>TEALOG <span class="arrow" aria-hidden="true"></span></h3>
+          </a>
+          <p>{{cases.tea}}</p>
+        </article>
+        <article>
+          <a class="case-link" href="https://joyful-outdoors.com" target="_blank" rel="noopener">
+            <div class="case-art joyful"><img src="{{@root}}assets/cases/joyful.webp" alt="{{cases.joyAlt}}" width="1280" height="720" /></div>
+            <h3>JOYFUL <span class="arrow" aria-hidden="true"></span></h3>
+          </a>
+          <p>{{cases.joy}}</p>
+        </article>
+      </div>
     </section>
 
-    <!-- FAQ -->
-    <section id="faq" class="section faq">
-      <header class="section-head">
-        <h2>{{faq.title}}</h2>
-      </header>
-      <dl class="faq-list">
-        <div class="qa"><dt>{{faq.q1}}</dt><dd>{{faq.a1}}</dd></div>
-        <div class="qa"><dt>{{faq.q2}}</dt><dd>{{faq.a2}}</dd></div>
-        <div class="qa"><dt>{{faq.q3}}</dt><dd>{{faq.a3}}</dd></div>
-        <div class="qa"><dt>{{faq.q4}}</dt><dd>{{faq.a4}}</dd></div>
-        <div class="qa"><dt>{{faq.q5}}</dt><dd>{{faq.a5}}</dd></div>
+    <section id="services" class="split-section">
+      <header><h2>{{services.title}}</h2><p>{{services.sub}}</p></header>
+      <dl class="service-list">
+        <div><dt>{{svc.1t}}</dt><dd>{{svc.1}}</dd></div>
+        <div><dt>{{svc.2t}}</dt><dd>{{svc.2}}</dd></div>
+        <div><dt>{{svc.3t}}</dt><dd>{{svc.3}}</dd></div>
+        <div><dt>{{svc.4t}}</dt><dd>{{svc.4}}</dd></div>
       </dl>
     </section>
 
-    <!-- Contact -->
-    <section id="contact" class="contact">
-      <img class="contact-mark" src="{{@root}}brand/svg/mark-reversed.svg" alt="" width="280" height="280" />
-      <h2 class="contact-title">
-        <span>{{contact.l1}}</span><br />
-        <em>{{contact.l2}}</em>
-      </h2>
-      <p>{{contact.sub}}</p>
-      <div class="contact-actions">
-        <a class="btn btn-light" href="{{@mailto}}">{{hero.cta}}</a>
-        <a class="mail" href="{{@mailto}}">{{@email}}</a>
+    <section id="products" class="catalogue">
+      <h2>{{products.title}}</h2>
+      <article class="app-row">
+        <div class="app-copy">
+          <h3>Orbit</h3>
+          <p class="app-kind">{{orbit.kind}}</p>
+          <p>{{orbit.desc}}</p>
+          <div class="app-links">{{@orbitStore}}
+            <a href="{{@root}}orbit/{{@orbitAnchor}}">{{orbit.support}}</a>
+          </div>
+        </div>
+        <div class="app-art orbit-views">
+          <img src="{{@root}}assets/orbit/02-day.webp" alt="{{orbit.alt}}" loading="lazy" width="540" height="1200" />
+          <img src="{{@root}}assets/orbit/03-focus.webp" alt="{{orbit.focusAlt}}" loading="lazy" width="540" height="1200" />
+          <img src="{{@root}}assets/orbit/04-almanac.webp" alt="{{orbit.almanacAlt}}" loading="lazy" width="540" height="1200" />
+        </div>
+      </article>
+      <article class="app-row">
+        <div class="app-copy">
+          <h3>Varde</h3>
+          <p class="app-kind">{{varde.kind}}</p>
+          <p>{{varde.desc}}</p>
+          <div class="app-links"><a href="https://varde.mossyware.com" target="_blank" rel="noopener">{{varde.open}} <span class="arrow" aria-hidden="true"></span></a></div>
+        </div>
+        <div class="app-art"><img src="{{@root}}assets/varde/hero-{{@code}}.webp" alt="{{varde.heroAlt}}" loading="lazy" width="1400" height="670" /></div>
+      </article>
+      <article id="stabbur" class="app-row">
+        <div class="app-copy">
+          <h3>Stabbur</h3>
+          <p class="app-kind">{{stabbur.kind}}</p>
+          <p>{{stabbur.desc}}</p>
+        </div>
+        <div class="app-art"><img src="{{@root}}assets/stabbur/desktop-{{@code}}.webp" alt="{{stabbur.alt}}" loading="lazy" width="1440" height="932" /></div>
+      </article>
+      <article class="game-row"><h3>{{sv.name}}</h3><p>{{sv.desc}}</p></article>
+    </section>
+
+    <section id="faq" class="split-section">
+      <h2>{{faq.title}}</h2>
+      <div class="questions">
+        <details><summary>{{faq.q1}}</summary><p>{{faq.a1}}</p></details>
+        <details><summary>{{faq.q2}}</summary><p>{{faq.a2}}</p></details>
+        <details><summary>{{faq.q3}}</summary><p>{{faq.a3}}</p></details>
+        <details><summary>{{faq.q4}}</summary><p>{{faq.a4}}</p></details>
+        <details><summary>{{faq.q5}}</summary><p>{{faq.a5}}</p></details>
       </div>
+    </section>
+    <section id="contact" class="contact">
+      <h2>{{contact.title}}</h2>
+      <div><p>{{contact.sub}}</p><a class="mail" href="{{@mailto}}">{{@email}}</a></div>
     </section>
   </main>
 
   <footer class="foot">
     <img src="{{@root}}brand/svg/horizontal-mono.svg" alt="MossyWare" width="112" height="20" />
-    <span>{{foot.tag}}</span>
     <span>© <span id="year">{{@year}}</span> MossyWare · ABN 48 841 349 708</span>
-    <a href="https://github.com/MarsOriginal/MossyWare" target="_blank" rel="noopener"><span>{{foot.src}}</span></a>
+    <a href="https://github.com/MarsOriginal/MossyWare" target="_blank" rel="noopener">{{foot.src}}</a>
   </footer>
-
   <script src="{{@root}}main.js"></script>
 </body>
 </html>
