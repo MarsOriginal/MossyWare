@@ -10,9 +10,9 @@
 
 ---
 
-MossyWare is a small software studio. Our day planner Orbit (日晷) 1.0 is on the App Store, our team board Varde is live at [varde.mossyware.com](https://varde.mossyware.com), our local file-sharing app Stabbur is in preview, our first game Svalbard Rhapsody is in development, and we build websites and apps for clients.
+MossyWare is a small software studio. Our day planner Orbit (日晷) 1.0 is on the App Store, our Android tablet notebook [Foldray](https://github.com/MarsOriginal/Foldray-Releases) is available as an APK, our team board Varde is live at [varde.mossyware.com](https://varde.mossyware.com), our local file-sharing app Stabbur is in preview, our first game Svalbard Rhapsody is in development, and we build websites and apps for clients.
 
-This repository holds the source of [mossyware.com](https://mossyware.com): a static, bilingual (English / 简体中文) one-page site with no build step and no dependencies.
+This repository holds the source of [mossyware.com](https://mossyware.com): a bilingual (English / 简体中文) homepage, Orbit support and privacy pages. The checked-in HTML is ready for GitHub Pages. Rebuilding the homepage requires only Node.js.
 
 ## Projects
 
@@ -46,6 +46,12 @@ A day planner for iPhone and Android with time blocks, a focus timer with lo‑f
 </p>
 
 Built with React 18, Vite and Capacitor 8 for the native shells; Web Audio for all sound; `lunar-javascript` for the almanac. Orbit's own source is kept private.
+
+### Foldray
+
+Foldray is a local notebook for Android 8.0+ tablets. Start a dated note, draw, highlight or type, then export the whole notebook as a PDF. The editable originals stay on the device. The [public release](https://github.com/MarsOriginal/Foldray-Releases/releases) (0.2.1) still installs as Brette Notebook (折页).
+
+The interactive sketch on the homepage demonstrates handwriting in the browser. Strokes stay in memory and disappear on reload.
 
 ### Varde: *a team board that shows what nobody has touched*
 
@@ -90,7 +96,7 @@ We design and build websites and web and mobile apps, then host and maintain the
 
 | | Client | What we did |
 |---|---|---|
-| <a href="https://tealog.com.au"><img src="docs/cases/tealog.jpg" width="320" alt="TEALOG 3.0 homepage: six teas, each written up as a numbered entry" /></a> | **TEALOG 3.0**<br/>[tealog.com.au](https://tealog.com.au) | Online shop for a Melbourne tea brand that sources directly from Fujian. Version 3.0 is a redesign as a tea journal: each tea is a numbered entry, and the brewing guide keeps a log of every steep. |
+| <a href="https://tealog.com.au"><img src="docs/cases/tealog.jpg" width="320" alt="TEALOG homepage with a painted tea table and a link to the shop" /></a> | **TEALOG 3.0**<br/>[tealog.com.au](https://tealog.com.au) | Online shop for a Melbourne tea brand that sources directly from Fujian. Version 3.0 is a redesign as a tea journal: each tea is a numbered entry, and the brewing guide keeps a log of every steep. |
 | <a href="https://joyful-outdoors.com"><img src="docs/cases/joyful.jpg" width="320" alt="JOYFUL GROUP homepage" /></a> | **JOYFUL GROUP**<br/>[joyful-outdoors.com](https://joyful-outdoors.com) | Company site for an outdoor-wear OEM / ODM manufacturer with factories in China, Myanmar and Bangladesh. |
 
 Get in touch: [marsli2000@outlook.com](mailto:marsli2000@outlook.com)
@@ -99,6 +105,7 @@ Get in touch: [marsli2000@outlook.com](mailto:marsli2000@outlook.com)
 
 ```
 src/page.html     page template ({{key}} = text from strings.mjs, {{@var}} = set by the build)
+src/pad.html      Foldray sketch and tools, included by the homepage template
 src/strings.mjs   all copy, English and Simplified Chinese
 scripts/build.mjs renders the pages below, plus structured data
 index.html        English page, https://mossyware.com/        (generated)
@@ -107,8 +114,11 @@ zh/index.html     Chinese page, https://mossyware.com/zh/     (generated)
 sitemap.xml       both pages with hreflang alternates           (generated)
 robots.txt        points crawlers at the sitemap
 styles.css        design tokens, layout, animations
-main.js           language preference and footer date
-assets/           Orbit icon and screenshots, client-site screenshots
+main.js           navigation, language preference, Orbit views and footer date
+assets/studio/    procedural canvas lighting and motion controls
+assets/foldray/   app icon, local writing demo styles and input handling
+assets/fonts/     self-hosted Geist and licence
+assets/           product and client screenshots, interaction assets
 brand/            logo kit (see below), favicon.svg, og-image.png
 docs/             images for this README
 favicon.ico, apple-touch-icon.png, site.webmanifest   browser and home-screen icons
@@ -145,8 +155,10 @@ The logo kit lives in [`brand/`](brand); [`brand/README.txt`](brand/README.txt) 
 
 Use `mark-small-*` below 48 px; the full mark is for 48 px and up. Reversed files go on dark backgrounds.
 
-On the site: the horizontal color lockup sits in the header, the reversed mark in the contact panel, the mono lockup in the footer, and the small mark is the favicon.
+The dark site uses the reversed lockup, with a moss green accent on a near-black ground. The small mark remains the favicon. The hero draws a seeded grain field with Canvas 2D. Only highlights animate after the initial render. The control in its corner pauses the animation. It also stops offscreen, in hidden tabs and under reduced motion.
+
+The motion layer and pointer spotlight in [assets/motion](assets/motion/) and [assets/moments](assets/moments/) use the [MIT-licensed](assets/motion/LICENSE) taste-skill components. See [assets/fonts/LICENSE](assets/fonts/LICENSE) for the Geist webfont licence.
 
 ---
 
-<sub>Site code: MIT (see [LICENSE](LICENSE)). Orbit, Svalbard Rhapsody, client names and screenshots © their respective owners.</sub>
+<sub>Site code: MIT (see [LICENSE](LICENSE)). Orbit, Foldray, Varde, Stabbur, Svalbard Rhapsody, client names and screenshots © their respective owners.</sub>

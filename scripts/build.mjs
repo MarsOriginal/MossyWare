@@ -12,13 +12,12 @@ import STRINGS from '../src/strings.mjs';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://mossyware.com/';
 const EMAIL = 'marsli2000@outlook.com';
-// Orbit's App Store page. Leave empty until the link is known; the button only shows once it is set.
+// The Orbit download link is omitted if its store URL is empty.
 const ORBIT_APP_STORE_URL = 'https://apps.apple.com/app/orbit-plan-focus/id6824755213';
-const FONTS = 'https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Geist:wght@400;500;600';
 
 const PAGES = {
-  en: { lang: 'en', path: '', root: '', fonts: `${FONTS}&display=swap` },
-  zh: { lang: 'zh-Hans', path: 'zh/', root: '../', fonts: `${FONTS}&family=Noto+Serif+SC:wght@400;600&display=swap` }
+  en: { lang: 'en', path: '', root: '' },
+  zh: { lang: 'zh-Hans', path: 'zh/', root: '../' }
 };
 
 // Every key must exist in both languages.
@@ -53,7 +52,7 @@ function structuredData(code) {
         image: SITE + 'brand/og-image.png',
         email: EMAIL,
         taxID: '48841349708', // ABN
-        description: STRINGS.en['meta.desc'],
+        description: t['meta.desc'],
         areaServed: [{ '@type': 'Country', name: 'Australia' }, 'Worldwide'],
         knowsLanguage: ['en', 'zh'],
         sameAs: ['https://github.com/MarsOriginal/MossyWare'],
@@ -81,7 +80,8 @@ function render(template, code, vars) {
   });
 }
 
-const template = readFileSync(join(ROOT, 'src/page.html'), 'utf8');
+const template = readFileSync(join(ROOT, 'src/page.html'), 'utf8')
+  .replace('{{>pad}}', () => readFileSync(join(ROOT, 'src/pad.html'), 'utf8').trim());
 const year = String(new Date().getFullYear());
 
 for (const code of ['en', 'zh']) {
@@ -94,16 +94,15 @@ for (const code of ['en', 'zh']) {
     url: SITE + page.path,
     enUrl: SITE,
     zhUrl: SITE + 'zh/',
-    home: './',
     otherHref: other === 'zh' ? page.root + 'zh/' : page.root,
     otherLang: PAGES[other].lang,
     otherCode: other,
     code,
+    teaPath: code === 'zh' ? '/zh' : '',
     orbitStore: ORBIT_APP_STORE_URL
-      ? `\n            <a href="${esc(ORBIT_APP_STORE_URL)}" target="_blank" rel="noopener">${esc(STRINGS[code]['orbit.storeCta'])} <span class="arrow" aria-hidden="true"></span></a>`
+      ? `\n            <a href="${esc(ORBIT_APP_STORE_URL)}" class="btn btn--secondary" target="_blank" rel="noopener">${esc(STRINGS[code]['orbit.storeCta'])} <span class="arrow" aria-hidden="true"></span></a>`
       : '',
     orbitAnchor: code === 'zh' ? '#zh-Hans' : '',
-    fonts: esc(page.fonts),
     email: EMAIL,
     mailto: esc(`mailto:${EMAIL}?subject=${encodeURIComponent(STRINGS[code]['contact.subject'])}`),
     year,
@@ -126,18 +125,18 @@ const nf = `<!doctype html>
   <link rel="icon" href="/favicon.ico" sizes="32x32" />
   <link rel="icon" href="/brand/favicon.svg" type="image/svg+xml" />
   <style>
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f4f3ee; color: #1a1a17; font: 16px/1.6 system-ui, sans-serif; padding: 24px; box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #080a09; color: #f1f4f1; font: 16px/1.6 system-ui, sans-serif; padding: 24px; box-sizing: border-box; }
     main { max-width: 440px; }
     img { height: 28px; margin-bottom: 40px; }
     h1 { font-size: 28px; font-weight: 500; margin: 0 0 8px; }
-    p { margin: 0 0 6px; color: #55574f; }
-    a { color: #4a5d3a; }
+    p { margin: 0 0 6px; color: #a5aca7; }
+    a { color: #a9f68a; }
     .zh { margin-top: 28px; }
   </style>
 </head>
 <body>
   <main>
-    <img src="/brand/svg/horizontal-color.svg" alt="MossyWare" />
+    <img src="/brand/svg/horizontal-reversed.svg" alt="MossyWare" />
     <h1>${esc(STRINGS.en['404.title'])}</h1>
     <p>${esc(STRINGS.en['404.body'])}</p>
     <p><a href="/">${esc(STRINGS.en['404.home'])}</a></p>

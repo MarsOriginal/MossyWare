@@ -7,7 +7,7 @@
   <title>Orbit | Plan less. Focus more. | MossyWare</title>
   <meta name="description" content="Orbit is a day planner for iPhone, Android and the web. Time blocks, a focus timer, an almanac, and optional encrypted sync. Support: support@mossyware.com." />
   <link rel="canonical" href="https://mossyware.com/orbit/" />
-  <meta name="theme-color" content="#f4f3ee" />
+  <meta name="theme-color" content="#080a09" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="MossyWare" />
   <meta property="og:title" content="Orbit — Plan less. Focus more." />
@@ -18,10 +18,7 @@
   <link rel="icon" href="../favicon.ico" sizes="32x32" />
   <link rel="icon" href="../brand/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&amp;family=Geist:wght@400;500;600&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css" />
+  <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="doc.css" />
   <script type="application/ld+json">
     {
@@ -44,7 +41,7 @@
   <a class="skip" href="#content">Skip to content</a>
   <header class="top">
     <a class="brand" href="../">
-      <img src="../brand/svg/horizontal-color.svg" alt="MossyWare" width="134" height="24" />
+      <img src="../brand/svg/horizontal-reversed.svg" alt="MossyWare" width="134" height="24" />
     </a>
     <nav class="nav" aria-label="Orbit">
       <a href="#features">Features</a>
@@ -56,9 +53,9 @@
 
   <main id="content">
     <div class="doc-wrap">
-      <p class="doc-kicker">iPhone, Android and web · version 1.0.0</p>
       <article class="project orbit" id="features">
         <div class="project-copy">
+          <p class="doc-kicker">iPhone, Android and the web · Version 1.0.0</p>
           <div class="project-id">
             <img src="../assets/orbit/icon.png" width="56" height="56" alt="" />
             <div>
@@ -67,11 +64,13 @@
             </div>
           </div>
           <p class="project-tagline">Plan less. Focus more.</p>
-          <p>Orbit lays out your day as time blocks on a timeline, runs a focus timer, and keeps an almanac page for each day. You can use it as a guest. An account is optional. On a Chinese home screen the app is named 日晷; in English it is Orbit.</p>
-          <p class="meta" style="margin-top:18px"><span>Zheng Li</span><span>MossyWare</span><span>English · 简体 · 繁體</span></p>
+          <p>Drag time blocks onto your schedule, start a focus timer or check today’s almanac. You can do all three without an account. On your home screen, look for <span lang="zh-Hans">日晷</span> if you use Chinese or Orbit if you use English.</p>
+          <p class="meta"><span>Zheng Li</span><span>MossyWare</span><span>English · 简体 · 繁體</span></p>
           <div class="doc-actions">
             <a class="btn" href="https://apps.apple.com/app/orbit-plan-focus/id6824755213" target="_blank" rel="noopener">Download on the App Store ↗</a>
             <a href="mailto:support@mossyware.com">Email support</a>
+          </div>
+          <div class="doc-actions secondary">
             <a href="privacy/">Privacy policy</a>
             <a href="privacy/#delete-account">Delete your account</a>
           </div>
@@ -82,73 +81,110 @@
             <g class="planet p1"><circle cx="250" cy="10" r="7" /></g>
             <g class="planet p2"><circle cx="250" cy="70" r="5" /></g>
           </svg>
-          <figure class="phone ph-l" aria-hidden="true"><img src="../assets/orbit/04-almanac.webp" alt="" width="540" height="1200" /></figure>
+          <figure class="phone"><img src="../assets/orbit/04-almanac.webp" alt="Orbit daily almanac" width="540" height="1200" /></figure>
           <figure class="phone ph-c"><img src="../assets/orbit/02-day.webp" alt="Orbit day view, with time blocks on a timeline" width="540" height="1200" /></figure>
-          <figure class="phone ph-r" aria-hidden="true"><img src="../assets/orbit/03-focus.webp" alt="" width="540" height="1200" /></figure>
+          <figure class="phone"><img src="../assets/orbit/03-focus.webp" alt="Orbit focus timer" width="540" height="1200" /></figure>
         </div>
       </article>
 
-      <div class="doc-prose">
+      <section class="overview">
         <h2>What Orbit does</h2>
-        <ul class="features" style="margin-top:8px">
-          <li><b>Day</b><span>Add a block, drag it onto the day, move it, resize it, or drop it back in the tray. A week strip sits above the timeline.</span></li>
-          <li><b>Focus</b><span>A countdown ring timed by the clock, so it stays correct in the background. Optional lo‑fi and singing-bowl sound, generated on the device. You can add 10 minutes.</span></li>
-          <li><b>Almanac</b><span>A page for each day. In Chinese: 宜 / 忌, the twelve double-hours, solar terms, the moon and a daily 签. In English: the moon, a sun sign, a tarot card, a lucky colour and number. It is traditional lore, for culture and curiosity, not advice.</span></li>
-          <li><b>Reminders</b><span>Local notifications before a block starts and when a focus session ends. The switch starts on, and you can turn it off. There is no push server.</span></li>
-          <li><b>Calendar</b><span>Off until you turn on Add to Calendar. Blocks are written into a calendar named “Orbit”, one way. On iPhone it is placed with iCloud when that is possible. On Android it stays on the device.</span></li>
-          <li><b>Widgets</b><span>On iPhone, Home Screen widgets can show the coming week, the focus timer and the almanac.</span></li>
-          <li><b>Guest or account</b><span>Continue as guest with no account. Or sign in with Apple (iPhone and the web, not Android), Google, or an email code.</span></li>
-          <li><b>Encrypted sync</b><span>Off unless an Apple or email account turns it on. Plans are encrypted on the device. The server stores ciphertext only. Google sign-in does not turn sync on.</span></li>
+        <ul class="features">
+          <li><b>Day</b><span>Choose a day from the week above the timeline. Drag a block from the tray to schedule it. You can move the block, change its length or drag it back to the tray.</span></li>
+          <li><b>Focus</b><span>The countdown ring uses your device’s clock to keep time while Orbit runs in the background. You can extend a session by 10 minutes. For background sound, choose lo-fi music or singing bowls. Your device generates both.</span></li>
+          <li><b>Almanac</b><span>Each day has a page showing the moon phase. The English edition includes a sun sign, a tarot card, a lucky colour and a lucky number. The Chinese edition covers solar terms, the 12 traditional two-hour periods, activities to try or avoid (宜忌) and a daily fortune (签). These entries describe traditional beliefs and offer no personal advice.</span></li>
+          <li><b>Reminders</b><span>Your device schedules notifications locally, without a push server. You’ll get a reminder before a block starts and when a focus session ends. Reminders are on by default, and you can turn them off.</span></li>
+          <li><b>Calendar</b><span>Turn on <em>Add to Calendar</em> to copy blocks to a calendar called Orbit. This one-way sync is off by default. On iPhone, Orbit uses iCloud when available. On Android, the calendar stays on your device.</span></li>
+          <li><b>Widgets</b><span>On iPhone, add widgets to your Home Screen to see the week ahead, the focus timer and the almanac.</span></li>
+          <li><b>Sign-in options</b><span>Use Orbit as a guest, sign in with Google or enter a code sent to your email. You can also sign in with Apple on iPhone and the web.</span></li>
+          <li><b>Encrypted sync</b><span>Sync is off by default. You can turn it on if you sign in with Apple or email. Orbit encrypts your plans on your device. The server stores only the encrypted copy. Sync is unavailable to guests and Google users.</span></li>
         </ul>
-        <p>Languages: English, 简体中文 and 繁體中文. Export writes a JSON backup you keep; import replaces the plans on that device. Orbit does not include analytics or advertising.</p>
+        <p>Orbit supports English, <span lang="zh-Hans">简体中文</span> and <span lang="zh-Hant">繁體中文</span>. You can export a JSON backup to keep. Importing a backup replaces the plans on that device. Orbit has no ads or analytics.</p>
+      </section>
 
-        <h2 id="support">Support</h2>
-        <p>Email <a href="mailto:support@mossyware.com">support@mossyware.com</a>. We usually reply within two working days. Published by Zheng Li (MossyWare).</p>
-        <p>Privacy policy: <a href="privacy/">https://mossyware.com/orbit/privacy</a>. How to delete an account: <a href="privacy/#delete-account">https://mossyware.com/orbit/privacy#delete-account</a>.</p>
+      <div class="support">
+        <nav aria-label="Support languages">
+          <a href="#support">English</a>
+          <a href="#zh-Hans" lang="zh-Hans">简体中文</a>
+          <a href="#zh-Hant" lang="zh-Hant">繁體中文</a>
+        </nav>
+        <div class="doc-prose">
+          <h2 id="support">Support</h2>
+          <p>For help with Orbit, email <a href="mailto:support@mossyware.com">support@mossyware.com</a>. We usually reply within two working days.</p>
+          <p>Orbit is published by Zheng Li (MossyWare).</p>
+          <p><a href="privacy/">Privacy policy</a> · <a href="privacy/#delete-account">Account deletion instructions</a></p>
 
-        <h3>Do I need an account?</h3>
-        <p>No. Choose <em>Continue as guest</em> on the welcome screen and the planner works on this device. Signing in with Apple or email lets you turn on encrypted sync. Signing in with Google puts your name, email and photo on this device; it does not create an Orbit server account and does not turn sync on. The first time you sign in, guest plans on this device are copied to the account if that account is still empty.</p>
+          <h3>Do I need an account?</h3>
+          <p>No. Select <em>Continue as guest</em> on the welcome screen. Your plans stay on this device. The first time you sign in, Orbit copies your guest plans to your account if it’s empty.</p>
+          <p>To use encrypted sync, sign in with Apple or email and turn on sync. If you sign in with Google, Orbit keeps your name, email address and profile photo URL on this device. It doesn’t create an account on Orbit’s server or enable sync.</p>
 
-        <h3>How do I add a block?</h3>
-        <p>Tap <em>New block</em>, give it a name, a type and a length, then drag it from the tray onto the day. Hold a block to move it. Tap it for Focus, done, edit and delete.</p>
+          <h3>How do I add a block?</h3>
+          <p>Tap <em>New block</em>, enter a name and choose a type and duration. Drag the block from the tray to the time you want. To move it later, press and hold it, then drag. Tap the block to start a focus session, mark it as done, edit it or delete it.</p>
 
-        <h3>Widgets and Calendar</h3>
-        <p>On iPhone, long-press the Home Screen, tap Edit, then Add Widget, and search for Orbit (or 日晷 if the phone is in Chinese). To see blocks in Calendar, turn on Me → Add to Calendar. Edits you make in Calendar are not copied back into Orbit.</p>
+          <h3>How do I add a widget on iPhone?</h3>
+          <p>Touch and hold an empty part of the Home Screen. Tap <em>Edit</em>, then <em>Add Widget</em>. Search for Orbit, or <span lang="zh-Hans">日晷</span> if your iPhone is set to Chinese.</p>
 
-        <h3>Delete your account</h3>
-        <p>In the app: Me → <em>Delete account and data</em>, then tap again to confirm. Guest mode has no account to delete. If you cannot open the app, see <a href="privacy/#delete-account">how to delete your account</a>, including the email request to support@mossyware.com.</p>
+          <h3>How do I see my blocks in Calendar?</h3>
+          <p>In Orbit, open <em>Me</em> and turn on <em>Add to Calendar</em>. Make changes in Orbit. Edits in Calendar won’t appear in Orbit.</p>
 
-        <section class="lang-block" id="zh-Hans" lang="zh-Hans">
-          <h2>支持 · 简体中文</h2>
-          <p>Orbit（中文主屏幕名称：日晷）是一款日程应用：时间块、专注计时和每日黄历。可以不注册，以游客身份使用。标语：少则得，专则明。</p>
-          <p>发邮件到 <a href="mailto:support@mossyware.com">support@mossyware.com</a>，通常两个工作日内回复。发布者：Zheng Li（MossyWare）。</p>
-          <p>隐私政策：<a href="privacy/#zh-Hans">https://mossyware.com/orbit/privacy</a>。删除账号：<a href="privacy/#delete-account">https://mossyware.com/orbit/privacy#delete-account</a>。</p>
-          <h3>必须注册账号吗？</h3>
-          <p>不需要。在欢迎页选择「以游客身份继续」。用 Apple 或邮箱登录后，可以开启加密同步。Google 登录只把姓名、邮箱和头像留在这台设备上，不会建立 Orbit 服务器账号，也不会开启同步。</p>
-          <h3>怎么添加任务块？</h3>
-          <p>点「新建任务块」，填写名称、类型和时长，再从托盘拖到当天的时间线上。按住可以移动，点一下可以专注、完成、编辑或删除。</p>
-          <h3>小组件、日历和删除账号</h3>
-          <p>在 iPhone 主屏幕长按，添加小组件，搜索 Orbit 或日晷。想在系统日历里看到任务块，打开「我的 → 同步到系统日历」。删除账号：我的 →「删除账号和数据」，再点一次确认。打不开 App 时，请看<a href="privacy/#delete-account">删除步骤</a>。</p>
-        </section>
+          <h3>How do I delete my account?</h3>
+          <p>Open <em>Me</em>, tap <em>Delete account and data</em>, then tap again to confirm. Guests have no account to delete.</p>
+          <p>If you can’t open Orbit, email support@mossyware.com to request deletion. The <a href="privacy/#delete-account">account deletion instructions</a> explain what to include.</p>
 
-        <section class="lang-block" id="zh-Hant" lang="zh-Hant">
-          <h2>支援 · 繁體中文</h2>
-          <p>Orbit（中文主畫面名稱：日晷）是一款行程應用：時間塊、專注計時和每日黃曆。可以不註冊，以遊客身份使用。標語：少則得，專則明。</p>
-          <p>寄信到 <a href="mailto:support@mossyware.com">support@mossyware.com</a>，通常兩個工作天內回覆。發行者：Zheng Li（MossyWare）。</p>
-          <p>隱私政策：<a href="privacy/#zh-Hant">https://mossyware.com/orbit/privacy</a>。刪除帳號：<a href="privacy/#delete-account">https://mossyware.com/orbit/privacy#delete-account</a>。</p>
-          <h3>一定要註冊帳號嗎？</h3>
-          <p>不需要。在歡迎頁選擇「以遊客身份繼續」。用 Apple 或電子郵件登入後，可以開啟加密同步。Google 登入只把姓名、電子郵件和頭像留在這台裝置上，不會建立 Orbit 伺服器帳號，也不會開啟同步。</p>
-          <h3>怎麼加入任務區塊？</h3>
-          <p>點「新建任務區塊」，填寫名稱、類型和時長，再從托盤拖到當天的時間線上。按住可以移動，點一下可以專注、完成、編輯或刪除。</p>
-          <h3>小工具、日曆和刪除帳號</h3>
-          <p>在 iPhone 主畫面長按，加入小工具，搜尋 Orbit 或日晷。想在系統日曆裡看到任務區塊，打開「我的 → 同步到系統日曆」。刪除帳號：我的 →「刪除帳號和資料」，再點一次確認。打不開 App 時，請看<a href="privacy/#delete-account">刪除步驟</a>。</p>
-        </section>
+          <section class="lang-block" id="zh-Hans" lang="zh-Hans">
+            <h2>日晷使用帮助</h2>
+            <p>手机语言设为中文时，Orbit 在主屏幕上显示为「日晷」。你可以把任务拖到时间轴上安排日程，需要专心时就启动计时器。每天还有一页黄历可以翻看。</p>
+            <p>日晷由 Zheng Li（MossyWare）发布。遇到问题，请发邮件至 <a href="mailto:support@mossyware.com">support@mossyware.com</a>。我们通常会在两个工作日内回复。</p>
+            <p><a href="privacy/#zh-Hans">隐私政策</a> · <a href="privacy/#delete-account">删除账号和数据的步骤</a></p>
+
+            <h3>不注册也能用吗？</h3>
+            <p>可以。在欢迎页点「以游客身份继续」，日程就保存在这台设备上。第一次登录时，如果账号里还没有日程，日晷会把这些日程复制到账号里。</p>
+            <p>需要加密同步时，请用 Apple 账号或邮箱登录，再开启同步。如果用 Google 登录，日晷会在本机保存你的姓名、邮箱地址和头像链接，不会在日晷的服务器上创建账号，也不支持加密同步。</p>
+
+            <h3>怎么添加或调整任务块？</h3>
+            <p>点「新建任务块」，填好名称，选好类型和时长，再把任务块从托盘拖到当天时间轴上对应的时段。想改时间，长按任务块再拖动。轻点任务块，就能开始专注、标记完成、编辑或删除任务。</p>
+
+            <h3>怎么在 iPhone 上添加小组件？</h3>
+            <p>长按主屏幕空白处，依次点「编辑」和「添加小组件」，然后搜索「日晷」。如果手机语言是英文，请搜索「Orbit」。</p>
+
+            <h3>怎么在系统日历里查看日程？</h3>
+            <p>打开日晷的「我的」页面，开启「同步到系统日历」。要调整日程，请在日晷里修改。你在系统日历里做的修改不会同步回日晷。</p>
+
+            <h3>怎么删除账号？</h3>
+            <p>在「我的」页面点「删除账号和数据」，再点一次确认。游客没有账号，所以看不到这个选项。</p>
+            <p>如果打不开日晷，请按<a href="privacy/#delete-account">账号删除说明</a>里的步骤，发邮件至 support@mossyware.com 申请删除。</p>
+          </section>
+
+          <section class="lang-block" id="zh-Hant" lang="zh-Hant">
+            <h2>日晷使用說明</h2>
+            <p>手機語言設為中文時，Orbit 在主畫面上會顯示為「日晷」。你可以將任務拖到時間軸上安排行程，需要專心時就啟動計時器。每天還有一頁黃曆可以翻閱。</p>
+            <p>日晷由 Zheng Li（MossyWare）發行。使用上有任何問題，請來信 <a href="mailto:support@mossyware.com">support@mossyware.com</a>。我們通常會在兩個工作天內回覆。</p>
+            <p><a href="privacy/#zh-Hant">隱私政策</a> · <a href="privacy/#delete-account">刪除帳號和資料的步驟</a></p>
+
+            <h3>沒註冊也能用嗎？</h3>
+            <p>可以。在歡迎畫面點選「以遊客身份繼續」，行程就會儲存在這台裝置上。第一次登入時，如果帳號裡還沒有行程，日晷會將這些行程複製到帳號裡。</p>
+            <p>如需加密同步，請用 Apple 帳號或電子郵件登入，再開啟同步。使用 Google 登入時，日晷會將你的姓名、電子郵件地址和個人相片網址儲存在這台裝置上，不會在日晷的伺服器上建立帳號，也無法使用加密同步。</p>
+
+            <h3>如何新增或調整任務區塊？</h3>
+            <p>點選「新建任務區塊」，輸入名稱，選好類型和所需時間，再把任務區塊從托盤拖到當天時間軸上的預定時段。想調整時間，按住區塊再拖移。點一下區塊，就能開始專注、標示為已完成、編輯或刪除任務。</p>
+
+            <h3>如何在 iPhone 上加入小工具？</h3>
+            <p>按住主畫面的空白處，依序點選「編輯」和「加入小工具」，再搜尋「日晷」。如果手機語言是英文，請搜尋「Orbit」。</p>
+
+            <h3>如何在系統日曆查看行程？</h3>
+            <p>在日晷中打開「我的」，開啟「同步到系統日曆」。要調整行程，請直接在日晷裡修改。你在系統日曆中所做的變更不會同步回日晷。</p>
+
+            <h3>如何刪除帳號？</h3>
+            <p>在「我的」頁面點選「刪除帳號和資料」，再點一次確認。遊客沒有帳號，因此不會看到這個選項。</p>
+            <p>如果無法開啟日晷，請依照<a href="privacy/#delete-account">刪除帳號的步驟</a>寄信至 support@mossyware.com 申請刪除。</p>
+          </section>
+        </div>
       </div>
     </div>
   </main>
 
   <footer class="foot">
-    <img src="../brand/svg/horizontal-mono.svg" alt="MossyWare" width="112" height="20" />
+    <img src="../brand/svg/horizontal-reversed.svg" alt="MossyWare" width="112" height="20" />
     <span>Orbit · Zheng Li</span>
     <span>© <span id="year">2026</span> MossyWare · ABN 48 841 349 708</span>
     <a href="privacy/">Privacy policy</a>

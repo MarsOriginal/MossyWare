@@ -1,0 +1,160 @@
+.foldray-pad {
+  container-type: inline-size;
+  position: relative;
+  display: flex;
+  box-sizing: border-box;
+  width: 100%;
+  aspect-ratio: 1.58;
+  border-radius: 5.1% / 8%;
+  padding: max(5px, 1.5%);
+  border: 1px solid transparent;
+  background:
+    linear-gradient(150deg, #1e201f, #0d0e0e 35%) padding-box,
+    linear-gradient(135deg, #707670, #c1c5bd 9%, #474d46 40%, #777e79 84%, #464e4b) border-box;
+  box-shadow: inset 0 0 0 1px #393b39, 0 16px 34px -14px #0009;
+  color-scheme: light;
+  color: #252d25;
+  isolation: isolate;
+}
+
+.pad-glass {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  display: grid;
+  grid-template-rows: clamp(44px, 9cqi, 54px) 1fr;
+  border-radius: 3.7% / 6%;
+  background: #fcfbf6;
+  overflow: hidden;
+}
+
+.pad-bar {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  padding: 0 1.4cqi 0 3.5cqi;
+  border-bottom: 1px solid #242d251d;
+  background: #fffefa;
+}
+
+.pad-title {
+  margin-inline-end: auto;
+  font-size: clamp(11px, 2.56cqi, 15px);
+  font-weight: 550;
+  letter-spacing: -.015em;
+  white-space: nowrap;
+}
+
+.foldray-pad button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex: none;
+  padding: 0;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  isolation: isolate;
+}
+
+.foldray-pad button::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 5px;
+  border-radius: inherit;
+  transition: transform .16s ease-out, background-color .16s ease-out;
+}
+
+.foldray-pad button:disabled { opacity: .36; cursor: default; }
+.foldray-pad button:focus-visible { outline: 2px solid #228042; outline-offset: -3px; }
+.foldray-pad button:enabled:active::before { transform: scale(.93); }
+.foldray-pad button[aria-pressed="true"] { color: #1f572b; }
+.foldray-pad button[aria-pressed="true"]::before { background: #e1efcf; }
+.foldray-pad button svg {
+  width: clamp(17px, 3.6cqi, 21px);
+  height: auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.foldray-pad .pad-toggle {
+  position: absolute;
+  right: 2.6cqi;
+  bottom: 1.6cqi;
+  color: #fff;
+  width: auto;
+  gap: 6px;
+  border-radius: 100px;
+  padding: 0 clamp(11px, 3cqi, 17px);
+  font: inherit;
+  font-size: clamp(12px, 2.35cqi, 14px);
+  font-weight: 550;
+  white-space: nowrap;
+}
+
+.foldray-pad .pad-toggle::before { inset: 5px 0; background: #203c29; }
+.foldray-pad .pad-toggle svg { width: 15px; }
+.foldray-pad[data-writing] .pad-toggle {
+  top: 0;
+  left: 1.6cqi;
+  right: auto;
+  bottom: auto;
+  height: clamp(44px, 9cqi, 54px);
+}
+
+.foldray-pad:not([data-ready]) button,
+.foldray-pad[data-writing] .pad-title,
+.foldray-pad[data-writing] .pad-toggle > :nth-child(-n+2),
+.foldray-pad:not([data-writing]) .pad-toggle > :nth-child(n+3),
+.pad-clear:not([data-empty]) svg:last-child,
+.pad-clear[data-empty] svg:first-child,
+.pad-paper[data-blank] .pad-study { display: none; }
+
+.pad-paper {
+  position: relative;
+  background: radial-gradient(circle, #39492933 .7px, transparent 1px) center / clamp(10px, 2.8cqi, 18px) clamp(10px, 2.8cqi, 18px);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.pad-paper svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.foldray-pad[data-ready] .pad-ink { cursor: crosshair; }
+.foldray-pad[data-writing] .pad-ink { touch-action: none; }
+
+@media (hover: hover) and (pointer: fine) {
+  .pad-bar button:enabled:hover::before { background-color: #e9ede4; }
+  .pad-bar button[aria-pressed="true"]:hover::before { background-color: #d1e8b7; }
+  .foldray-pad .pad-toggle:hover::before { background-color: #30573c; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html:not([data-paused]) .pad-intro :where(.pad-note path) {
+    stroke-dasharray: 1;
+    animation: pad-write .36s ease-out both;
+  }
+  html:not([data-paused]) .pad-intro .pad-script { animation-delay: .19s; animation-duration: .64s; }
+  html:not([data-paused]) .pad-intro .pad-arrow { animation-delay: .75s; }
+}
+
+@keyframes pad-write {
+  0% { stroke-dashoffset: 1; opacity: 0; }
+  5% { opacity: 1; }
+  100% { stroke-dashoffset: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .foldray-pad button::before { transition: none; }
+}
+html[data-paused] .foldray-pad button::before { transition: none; }
