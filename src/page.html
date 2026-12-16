@@ -119,9 +119,9 @@
           </div>
           <div class="app-frame orbit-views">
             <div class="phones" role="group" aria-label="{{orbit.views}}">
-              <button aria-pressed="false" aria-label="{{orbit.day}}" data-slot="left"><img src="{{@root}}assets/orbit/02-day.webp" srcset="{{@root}}assets/orbit/02-day-160.webp 160w, {{@root}}assets/orbit/02-day-320.webp 320w, {{@root}}assets/orbit/02-day.webp 540w" sizes="(max-width: 720px) 26vw, (max-width: 920px) 184px, (max-width: 1200px) 14vw, 190px" alt="{{orbit.alt}}" loading="lazy" width="540" height="1200" /></button>
-              <button aria-pressed="true" aria-label="{{orbit.focus}}" data-slot="center"><img src="{{@root}}assets/orbit/03-focus.webp" srcset="{{@root}}assets/orbit/03-focus-160.webp 160w, {{@root}}assets/orbit/03-focus-320.webp 320w, {{@root}}assets/orbit/03-focus.webp 540w" sizes="(max-width: 720px) 26vw, (max-width: 920px) 184px, (max-width: 1200px) 14vw, 190px" alt="{{orbit.focusAlt}}" loading="lazy" width="540" height="1200" /></button>
-              <button aria-pressed="false" aria-label="{{orbit.almanac}}" data-slot="right"><img src="{{@root}}assets/orbit/04-almanac.webp" srcset="{{@root}}assets/orbit/04-almanac-160.webp 160w, {{@root}}assets/orbit/04-almanac-320.webp 320w, {{@root}}assets/orbit/04-almanac.webp 540w" sizes="(max-width: 720px) 26vw, (max-width: 920px) 184px, (max-width: 1200px) 14vw, 190px" alt="{{orbit.almanacAlt}}" loading="lazy" width="540" height="1200" /></button>
+              <button aria-pressed="false" aria-label="{{orbit.day}}" data-slot="left"><img src="{{@orbitImages}}02-day.webp" srcset="{{@orbitImages}}02-day-160.webp 160w, {{@orbitImages}}02-day-320.webp 320w, {{@orbitImages}}02-day.webp 540w" sizes="(max-width: 720px) 26vw, (max-width: 920px) 184px, (max-width: 1200px) 14vw, 190px" alt="{{orbit.alt}}" loading="lazy" width="540" height="1200" /></button>
+              <button aria-pressed="true" aria-label="{{orbit.focus}}" data-slot="center"><img src="{{@orbitImages}}03-focus.webp" srcset="{{@orbitImages}}03-focus-160.webp 160w, {{@orbitImages}}03-focus-320.webp 320w, {{@orbitImages}}03-focus.webp 540w" sizes="(max-width: 720px) 26vw, (max-width: 920px) 184px, (max-width: 1200px) 14vw, 190px" alt="{{orbit.focusAlt}}" loading="lazy" width="540" height="1200" /></button>
+              <button aria-pressed="false" aria-label="{{orbit.almanac}}" data-slot="right"><img src="{{@orbitImages}}04-almanac.webp" srcset="{{@orbitImages}}04-almanac-160.webp 160w, {{@orbitImages}}04-almanac-320.webp 320w, {{@orbitImages}}04-almanac.webp 540w" sizes="(max-width: 720px) 26vw, (max-width: 920px) 184px, (max-width: 1200px) 14vw, 190px" alt="{{orbit.almanacAlt}}" loading="lazy" width="540" height="1200" /></button>
             </div>
             <div class="view-controls" hidden>
               <button type="button" aria-pressed="false">{{orbit.day}}</button>
@@ -153,7 +153,9 @@
               <p>{{varde.desc}}</p>
               <a class="text-link" href="https://varde.mossyware.com" target="_blank" rel="noopener">{{varde.open}}<span class="arrow" aria-hidden="true"></span></a>
             </div>
-            <div class="desktop board"><img src="{{@root}}assets/varde/hero-{{@code}}.webp" srcset="{{@root}}assets/varde/hero-{{@code}}-620.webp 620w, {{@root}}assets/varde/hero-{{@code}}.webp 1400w" sizes="(max-width: 720px) 90vw, (max-width: 1300px) 45vw, 588px" alt="{{varde.heroAlt}}" loading="lazy" width="1400" height="670" /></div>
+            <div class="desktop board">
+              <img src="{{@root}}assets/varde/moss-{{@code}}.webp" alt="{{varde.mossAlt}}" loading="lazy" />
+            </div>
           </article>
           <article id="stabbur">
             <div class="app-copy">
@@ -161,7 +163,10 @@
               <p class="app-kind">{{stabbur.kind}}</p>
               <p>{{stabbur.desc}}</p>
             </div>
-            <div class="desktop storage"><img src="{{@root}}assets/stabbur/desktop-{{@code}}.webp" srcset="{{@root}}assets/stabbur/desktop-{{@code}}-620.webp 620w, {{@root}}assets/stabbur/desktop-{{@code}}.webp 1440w" sizes="(max-width: 720px) 90vw, (max-width: 1300px) 45vw, 588px" alt="{{stabbur.alt}}" loading="lazy" width="1440" height="932" /></div>
+            <div class="desktop storage">
+              <img src="{{@root}}assets/stabbur/desktop-{{@code}}.webp" srcset="{{@root}}assets/stabbur/desktop-{{@code}}-620.webp 620w, {{@root}}assets/stabbur/desktop-{{@code}}.webp 1440w" sizes="(max-width: 720px) 72vw, (max-width: 1300px) 36vw, 460px" alt="{{stabbur.alt}}" loading="lazy" width="1440" height="932" />
+              <img class="storage-phone" src="{{@root}}assets/stabbur/mobile-{{@code}}.webp" alt="{{stabbur.mobileAlt}}" loading="lazy" width="390" height="890" />
+            </div>
           </article>
         </div>
         <article id="svalbard">

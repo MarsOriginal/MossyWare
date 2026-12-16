@@ -51,21 +51,23 @@ Built with React 18, Vite and Capacitor 8 for the native shells; Web Audio for a
 
 Foldray is a local notebook for Android 8.0+ tablets. Start a dated note, draw, highlight or type, then export the whole notebook as a PDF. The editable originals stay on the device. The [public release](https://github.com/MarsOriginal/Foldray-Releases/releases) (0.2.1) still installs as Brette Notebook (折页).
 
-The interactive sketch on the homepage demonstrates handwriting in the browser. Strokes stay in memory and disappear on reload.
+<p align="center">
+  <img src="assets/foldray/moon-en.webp" width="820" alt="Foldray’s Moon journal with a floating pen palette and handwritten notes beside a first quarter moon" />
+</p>
+
+The Moon journal preview comes from the 0.3.0 development build. Select **Try the pen** on the homepage to draw in the browser. Strokes stay in memory and disappear on reload.
 
 ### Varde: *a team board that shows what nobody has touched*
 
 A team kanban board in the browser, live at [varde.mossyware.com](https://varde.mossyware.com): sign up, start a team and invite the others. It keeps working when the connection drops.
 
 <p align="center">
-  <img src="docs/varde/hero.jpg" width="820" alt="A Varde board in dark and light mode, with mossy cards and a list over its limit" />
+  <img src="assets/varde/moss-en.webp" width="360" alt="Moss grows thicker on Varde cards left untouched for 9, 18 and 40 days" />
 </p>
 
 *Varde* is Norwegian for a cairn, the pile of stones that marks a path. Each card is a stone, and a card nobody has touched for 7, 14 or 30 days grows a band of moss along its edge. Once a week, **Review** gathers every mossy card so you can keep going, look again in a week, or archive.
 
 <p align="center">
-  <img src="docs/varde/moss.jpg" width="260" alt="Three cards with moss bands, idle for 40, 18 and 9 days" />
-  &nbsp;
   <img src="docs/varde/quickadd.jpg" width="260" alt="One line of text becomes a card with a due date, a person and a label" />
 </p>
 <p align="center"><img src="docs/varde/review.jpg" width="620" alt="The weekly moss review" /></p>
@@ -84,7 +86,10 @@ A team kanban board in the browser, live at [varde.mossyware.com](https://varde.
 
 Stabbur shares a folder on a Mac or Windows PC with paired browsers on the same local network. Scan a one-time QR code to send a file from your phone. The original stays on the host, so you can download it later from another paired device while the host is awake. Currently in private preview.
 
-![Stabbur on Windows showing stored files and folder controls](docs/stabbur/desktop.jpg)
+<p align="center">
+  <img src="docs/stabbur/desktop.jpg" width="620" alt="Stabbur on Windows showing stored files and folder controls" />
+  <img src="assets/stabbur/mobile-en.webp" width="176" alt="Stabbur file transfers in a phone browser" />
+</p>
 
 ### Svalbard Rhapsody · 斯瓦尔巴狂想曲
 
@@ -116,11 +121,11 @@ robots.txt        points crawlers at the sitemap
 styles.css        design tokens, layout, animations
 main.js           navigation, language preference, Orbit views and footer date
 assets/studio/    procedural canvas lighting and motion controls
-assets/foldray/   app icon, local writing demo styles and input handling
+assets/foldray/   app icon, Moon journal screenshots and local writing demo
 assets/fonts/     self-hosted Geist and licence
 assets/           product and client screenshots, interaction assets
 brand/            logo kit (see below), favicon.svg, og-image.png
-docs/             images for this README
+docs/             additional images for this README
 favicon.ico, apple-touch-icon.png, site.webmanifest   browser and home-screen icons
 CNAME             custom domain for GitHub Pages
 ```

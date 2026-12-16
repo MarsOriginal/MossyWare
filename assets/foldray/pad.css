@@ -28,6 +28,18 @@
   overflow: hidden;
 }
 
+.pad-preview {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #e2e8e5;
+}
+
+.foldray-pad[data-ready] { margin-bottom: 60px; }
+.foldray-pad[data-writing] .pad-preview,
+.foldray-pad:not([data-writing]) :is(.pad-bar, .pad-paper) { display: none; }
+
 .pad-bar {
   display: flex;
   align-items: center;
@@ -91,9 +103,10 @@
 
 .foldray-pad .pad-toggle {
   position: absolute;
-  right: 2.6cqi;
-  bottom: 1.6cqi;
-  color: #fff;
+  top: calc(100% + 16px);
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--ink);
   width: auto;
   gap: 6px;
   border-radius: 100px;
@@ -104,18 +117,11 @@
   white-space: nowrap;
 }
 
-.foldray-pad .pad-toggle::before { inset: 5px 0; background: #203c29; }
+.foldray-pad .pad-toggle::before { inset: 0; background: #ffffff0a; border: 1px solid var(--line-strong); }
 .foldray-pad .pad-toggle svg { width: 15px; }
-.foldray-pad[data-writing] .pad-toggle {
-  top: 0;
-  left: 1.6cqi;
-  right: auto;
-  bottom: auto;
-  height: clamp(44px, 9cqi, 54px);
-}
+.foldray-pad .pad-toggle:focus-visible { outline-color: var(--action); }
 
 .foldray-pad:not([data-ready]) button,
-.foldray-pad[data-writing] .pad-title,
 .foldray-pad[data-writing] .pad-toggle > :nth-child(-n+2),
 .foldray-pad:not([data-writing]) .pad-toggle > :nth-child(n+3),
 .pad-clear:not([data-empty]) svg:last-child,

@@ -273,9 +273,9 @@
           </div>
           <div class="app-frame orbit-views">
             <div class="phones" role="group" aria-label="日晷界面预览">
-              <button aria-pressed="false" aria-label="日程" data-slot="left"><img src="../assets/orbit/02-day.webp" srcset="../assets/orbit/02-day-160.webp 160w, ../assets/orbit/02-day-320.webp 320w, ../assets/orbit/02-day.webp 540w" sizes="(max-width: 720px) 26vw, (max-width: 920px) 184px, (max-width: 1200px) 14vw, 190px" alt="日晷的日程表" loading="lazy" width="540" height="1200" /></button>
-              <button aria-pressed="true" aria-label="专注" data-slot="center"><img src="../assets/orbit/03-focus.webp" srcset="../assets/orbit/03-focus-160.webp 160w, ../assets/orbit/03-focus-320.webp 320w, ../assets/orbit/03-focus.webp 540w" sizes="(max-width: 720px) 26vw, (max-width: 920px) 184px, (max-width: 1200px) 14vw, 190px" alt="日晷的专注计时器" loading="lazy" width="540" height="1200" /></button>
-              <button aria-pressed="false" aria-label="黄历" data-slot="right"><img src="../assets/orbit/04-almanac.webp" srcset="../assets/orbit/04-almanac-160.webp 160w, ../assets/orbit/04-almanac-320.webp 320w, ../assets/orbit/04-almanac.webp 540w" sizes="(max-width: 720px) 26vw, (max-width: 920px) 184px, (max-width: 1200px) 14vw, 190px" alt="日晷的每日黄历" loading="lazy" width="540" height="1200" /></button>
+              <button aria-pressed="false" aria-label="日程" data-slot="left"><img src="../assets/orbit/zh/02-day.webp" srcset="../assets/orbit/zh/02-day-160.webp 160w, ../assets/orbit/zh/02-day-320.webp 320w, ../assets/orbit/zh/02-day.webp 540w" sizes="(max-width: 720px) 26vw, (max-width: 920px) 184px, (max-width: 1200px) 14vw, 190px" alt="日晷的日程表" loading="lazy" width="540" height="1200" /></button>
+              <button aria-pressed="true" aria-label="专注" data-slot="center"><img src="../assets/orbit/zh/03-focus.webp" srcset="../assets/orbit/zh/03-focus-160.webp 160w, ../assets/orbit/zh/03-focus-320.webp 320w, ../assets/orbit/zh/03-focus.webp 540w" sizes="(max-width: 720px) 26vw, (max-width: 920px) 184px, (max-width: 1200px) 14vw, 190px" alt="日晷的专注计时器" loading="lazy" width="540" height="1200" /></button>
+              <button aria-pressed="false" aria-label="黄历" data-slot="right"><img src="../assets/orbit/zh/04-almanac.webp" srcset="../assets/orbit/zh/04-almanac-160.webp 160w, ../assets/orbit/zh/04-almanac-320.webp 320w, ../assets/orbit/zh/04-almanac.webp 540w" sizes="(max-width: 720px) 26vw, (max-width: 920px) 184px, (max-width: 1200px) 14vw, 190px" alt="日晷的每日黄历" loading="lazy" width="540" height="1200" /></button>
             </div>
             <div class="view-controls" hidden>
               <button type="button" aria-pressed="false">日程</button>
@@ -294,10 +294,14 @@
               <a class="btn btn--secondary" href="https://github.com/MarsOriginal/Foldray-Releases/releases/download/v0.2.1/Brette-Notebook.apk">下载 APK<span class="arrow down" aria-hidden="true"></span></a>
               <a class="text-link" href="https://github.com/MarsOriginal/Foldray-Releases/releases" target="_blank" rel="noopener">更新记录<span class="arrow" aria-hidden="true"></span></a>
             </div>
-            <p class="version">需要 Android 8.0 或更高版本。下载的是 0.2.1 版，安装后仍叫「折页」。</p>
+            <p class="version">截图来自开发中的 Foldray 0.3.0。下载的是 0.2.1 版，安装后仍叫「折页」，需要 Android 8.0 或更高版本。</p>
           </div>
           <div class="app-frame pad-frame"><div class="foldray-pad" role="group" aria-label="手写演示">
   <div class="pad-glass">
+    <img class="pad-preview" src="../assets/foldray/moon-zh.webp"
+         srcset="../assets/foldray/moon-zh-800.webp 800w, ../assets/foldray/moon-zh.webp 1920w"
+         sizes="(max-width: 720px) 90vw, (max-width: 920px) 600px, (max-width: 1360px) 46vw, 620px"
+         alt="Foldray《观星手记》的月相观测页，展示悬浮画笔工具栏、上弦月手绘图和手写批注" loading="lazy" width="1920" height="1200" />
     <div class="pad-bar">
       <span class="pad-title">手写演示</span>
       <button type="button" data-tool="pen" aria-pressed="true" aria-label="钢笔" title="钢笔">
@@ -384,13 +388,13 @@
       </svg>
       <svg class="pad-ink" viewBox="0 0 960 500" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke-linejoin="round" stroke-linecap="round"></svg>
     </div>
-    <button type="button" class="pad-toggle">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 4a2.5 2.5 0 1 1 3.5 3.5L8 20l-5 1 1-5zM14 7l3.5 3.5"/></svg>
-      <span>试写</span>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>
-      <span>完成</span>
-    </button>
   </div>
+  <button type="button" class="pad-toggle">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 4a2.5 2.5 0 1 1 3.5 3.5L8 20l-5 1 1-5zM14 7l3.5 3.5"/></svg>
+    <span>试写</span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>
+    <span>完成</span>
+  </button>
 </div></div>
         </article>
 
@@ -402,7 +406,9 @@
               <p>任务卡一周没更新，边上就会长出苔藓。每周回顾时，Varde 会把这些卡片列出来，方便大家决定哪些接着做，哪些归档。离线时也能改，联网后自动同步。</p>
               <a class="text-link" href="https://varde.mossyware.com" target="_blank" rel="noopener">打开 Varde<span class="arrow" aria-hidden="true"></span></a>
             </div>
-            <div class="desktop board"><img src="../assets/varde/hero-zh.webp" srcset="../assets/varde/hero-zh-620.webp 620w, ../assets/varde/hero-zh.webp 1400w" sizes="(max-width: 720px) 90vw, (max-width: 1300px) 45vw, 588px" alt="Varde 看板的深色和浅色界面，部分卡片边缘长出了苔藓，有一列已超出任务上限" loading="lazy" width="1400" height="670" /></div>
+            <div class="desktop board">
+              <img src="../assets/varde/moss-zh.webp" alt="Varde 的三张任务卡分别有 40 天、18 天和 9 天没更新，闲置越久，左侧的苔藓越厚" loading="lazy" />
+            </div>
           </article>
           <article id="stabbur">
             <div class="app-copy">
@@ -410,7 +416,10 @@
               <p class="app-kind">局域网传文件 · 内测中</p>
               <p>在 Mac 或 Windows 电脑上选好共享文件夹。手机连上同一网络，扫码就能从浏览器传文件。文件存在电脑上，只要电脑开着且没有休眠，配对过的设备都能下载。</p>
             </div>
-            <div class="desktop storage"><img src="../assets/stabbur/desktop-zh.webp" srcset="../assets/stabbur/desktop-zh-620.webp 620w, ../assets/stabbur/desktop-zh.webp 1440w" sizes="(max-width: 720px) 90vw, (max-width: 1300px) 45vw, 588px" alt="Windows 版 Stabbur 的共享文件夹、文件列表和传输进度" loading="lazy" width="1440" height="932" /></div>
+            <div class="desktop storage">
+              <img src="../assets/stabbur/desktop-zh.webp" srcset="../assets/stabbur/desktop-zh-620.webp 620w, ../assets/stabbur/desktop-zh.webp 1440w" sizes="(max-width: 720px) 72vw, (max-width: 1300px) 36vw, 460px" alt="Windows 版 Stabbur 的共享文件夹、文件列表和传输进度" loading="lazy" width="1440" height="932" />
+              <img class="storage-phone" src="../assets/stabbur/mobile-zh.webp" alt="文件谷仓手机端的文件上传入口、传输记录和已存文件" loading="lazy" width="390" height="890" />
+            </div>
           </article>
         </div>
         <article id="svalbard">

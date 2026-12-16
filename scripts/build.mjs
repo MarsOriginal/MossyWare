@@ -99,6 +99,7 @@ for (const code of ['en', 'zh']) {
     otherCode: other,
     code,
     teaPath: code === 'zh' ? '/zh' : '',
+    orbitImages: page.root + 'assets/orbit/' + page.path,
     orbitStore: ORBIT_APP_STORE_URL
       ? `\n            <a href="${esc(ORBIT_APP_STORE_URL)}" class="btn btn--secondary" target="_blank" rel="noopener">${esc(STRINGS[code]['orbit.storeCta'])} <span class="arrow" aria-hidden="true"></span></a>`
       : '',
